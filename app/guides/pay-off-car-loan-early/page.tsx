@@ -98,8 +98,7 @@ export default function Page() {
       </p>
       <p>
         If you instead add $200 a month from that point, the remaining balance is repaid in 27 months rather than 36, and the
-        remaining interest is $1,687.89, a saving of about $627.75. Starting earlier saves more than starting later. Each payment also shows its split between principal and interest in the{" "}
-        <Link href="/calculators/loan-amortization">loan amortization calculator</Link>.
+        remaining interest is $1,687.89, a saving of about $627.75. Starting earlier saves more than starting later.
       </p>
       <p>
         These numbers are a best case. A real payoff figure is quoted by your lender for a specific date and can include accrued
@@ -149,7 +148,7 @@ export default function Page() {
       <ul>
         <li><strong>1. Check the cost.</strong> Note your APR, the balance and any penalty or fee for repaying early.</li>
         <li><strong>2. Cover the basics.</strong> Hold a starter emergency fund and clear any debt with a higher rate.</li>
-        <li><strong>3. Compare returns honestly.</strong> Your loan rate is a certain return. A savings rate or investment return may be lower or riskier. The same trade-off is explored for homes in <Link href="/guides/overpay-mortgage-or-invest">overpay your mortgage or invest</Link>.</li>
+        <li><strong>3. Compare returns honestly.</strong> Your loan rate is a certain return. A savings rate or investment return may be lower or riskier.</li>
         <li><strong>4. Pick an amount you can keep up.</strong> A steady $100 beats a big plan you abandon. Make sure the lender applies extra money to principal, not to next month&apos;s payment.</li>
         <li><strong>5. Keep the standard payment.</strong> Extra payments are optional, so you keep the lower required amount as a safety net in a tight month.</li>
       </ul>
