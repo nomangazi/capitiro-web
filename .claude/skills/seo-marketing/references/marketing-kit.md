@@ -188,6 +188,13 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Title: Car Loan: 48 vs 72 Months, the Real Cost
 - Description: On a $30,000 loan at 7% APR, a 72-month term costs $2,343.26 more interest than 48 months, though the payment is $206.92 lower. See the numbers for 36 to 84 months, the negative equity risk and how to choose.
 
+#### Pay off your car loan early?
+- Board: Debt Payoff and Credit Card Help
+- Image: https://www.capitiro.com/pin/guides/pay-off-car-loan-early
+- Destination: https://www.capitiro.com/guides/pay-off-car-loan-early
+- Title: Should You Pay Off Your Car Loan Early? The Real Savings
+- Description: On an assumed $30,000 car loan at 7.5% over 60 months, paying $200 extra a month clears it 17 months early and saves $1,784.27 in interest. See extra-payment and lump-sum scenarios, a worked payoff example and how to decide.
+
 #### What is your FIRE number
 - Board: Retirement Planning Basics
 - Image: https://www.capitiro.com/pin/guides/fire-number
