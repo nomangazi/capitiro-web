@@ -16,6 +16,27 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "pay-off-car-loan-early",
+    title: "Should You Pay Off Your Car Loan Early?",
+    description:
+      "On an assumed $30,000 car loan at 7.5% over 60 months, paying $200 extra a month clears it 17 months early and saves $1,784.27 in interest.",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    readingMinutes: 7,
+    calculator: "auto-loan",
+  },
+  {
+    slug: "mortgage-rates-and-affordability",
+    title: "How Mortgage Rates Change How Much House You Can Afford",
+    seoTitle: "Mortgage Rates and How Much House You Can Afford",
+    description:
+      "On an assumed $100,000 income and $60,000 down, a 5% rate supports a $381,319 home but 8% only $308,338: $72,981 less at the same budget.",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    readingMinutes: 7,
+    calculator: "home-affordability",
+  },
+  {
     slug: "lease-vs-buy-car",
     title: "Lease vs Buy a Car: The Full Cost",
     seoTitle: "Lease vs Buy a Car: Total Cost Over 3 and 6 Years",
