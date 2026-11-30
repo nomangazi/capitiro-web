@@ -125,7 +125,7 @@ export default function Page() {
       </ul>
       <p>
         <strong>Rule of thumb for this household: each extra point of rate costs roughly $21,000 to $27,500 of home price, about
-        6.5% to 7% of the price.</strong> Across the whole 5% to 8% range the average is about $24,300 per point. This is a rule
+        6.5% to 7.2% of the price.</strong> Across the whole 5% to 8% range the average is about $24,300 per point. This is a rule
         from our assumed numbers, not a universal constant. Your income, debts, down payment and local tax rate will change it, so
         rerun the calculator with your own inputs.
       </p>
@@ -151,7 +151,7 @@ export default function Page() {
 
       <h2>How do you decide: buy now, wait, or pay for a lower rate?</h2>
       <ol>
-        <li><strong>Stress-test your payment.</strong> Run the loan at one or two percentage points above your quote. If the higher payment would break your budget, choose a cheaper home or a larger down payment. This matters most for variable-rate loans, which our <Link href="/guides/fixed-vs-variable-rate-mortgage">fixed vs variable rate guide</Link> compares.</li>
+        <li><strong>Stress-test your payment.</strong> Run the loan at one or two percentage points above your quote. If the higher payment would break your budget, choose a cheaper home or a larger down payment. This matters most for variable-rate loans, where the rate can change after you buy.</li>
         <li><strong>Compare buying with waiting honestly.</strong> Waiting for a lower rate only helps if the rate actually falls and prices do not rise by more. Nobody can promise either, so price the wait: rent paid, savings added, and the risk that the house costs more.</li>
         <li><strong>Remember you can refinance later.</strong> If rates fall after you buy, a refinance may lower the payment, but it has closing costs and no guarantee, so do not rely on it to make today&apos;s payment work.</li>
         <li><strong>Price any buydown with a break-even.</strong> Lenders may offer a lower rate in exchange for upfront points. As an illustration, assume one point ($3,000 on a $300,000 loan) lowers the rate from 6.5% to 6.25%. P&amp;I falls from $1,896 to $1,847, saving about $49 a month, so the $3,000 takes about 61 months (just over 5 years) to earn back. If you may sell or refinance sooner, it does not pay. Real offers vary, so read our <Link href="/guides/mortgage-points">mortgage points guide</Link>.</li>
