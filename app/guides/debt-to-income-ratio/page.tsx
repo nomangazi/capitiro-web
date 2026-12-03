@@ -44,8 +44,8 @@ export default function Page() {
       <h2>What is a debt-to-income ratio?</h2>
       <p>
         DTI measures how much of your pre-tax income is already committed to debt each month. Add up your monthly debt payments,
-        then divide by your gross monthly income. The US Consumer Financial Protection Bureau explains the idea in its{" "}
-        <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/" target="_blank" rel="noopener noreferrer">guide to debt-to-income ratios</a>.
+        then divide by your gross monthly income. For general US home-buying guidance, see the Consumer Financial Protection Bureau&apos;s{" "}
+        <a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener noreferrer">Owning a Home</a> resources.
         Lenders use the ratio because it shows how much room is left in your budget before a new payment is added.
       </p>
       <p>
