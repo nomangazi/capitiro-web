@@ -5,9 +5,9 @@ import { buildMetadata, type FaqItem } from "@/lib/seo";
 const SLUG = "loan-amortization";
 
 export const metadata = buildMetadata({
-  title: "Loan Amortization Calculator & Schedule",
+  title: "Loan Amortization Calculator with Extra Payments",
   description:
-    "Calculate your monthly loan payment, total interest and full amortization schedule. See how extra payments shorten your loan and save interest.",
+    "Free loan amortization calculator: get your monthly payment, total interest and a month-by-month schedule, and see how extra payments save interest.",
   path: `/calculators/${SLUG}`,
 });
 

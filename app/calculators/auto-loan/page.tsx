@@ -5,9 +5,9 @@ import { buildMetadata, type FaqItem } from "@/lib/seo";
 const SLUG = "auto-loan";
 
 export const metadata = buildMetadata({
-  title: "Auto Loan Calculator with Trade-In & Tax",
+  title: "Car Payment Calculator: Trade-In, Tax, Negative Equity",
   description:
-    "Car loan calculator: find your monthly payment with trade-in, negative equity, sales tax and fees. Compare 48, 60 and 72 month terms and total interest.",
+    "Estimate your car payment with trade-in, negative equity, sales tax and fees. Compare 36 to 84 month terms and see total interest and cost instantly.",
   path: `/calculators/${SLUG}`,
 });
 
@@ -31,6 +31,11 @@ const faqs: FaqItem[] = [
     question: "What is negative equity on a trade-in?",
     answer:
       "Negative equity means you owe more on your current car than it is worth. For example, an $8,000 trade-in with $11,000 owed leaves $3,000 uncovered. Dealers can add that amount to your new loan, which raises the amount financed, the payment and the interest you pay.",
+  },
+  {
+    question: "How much is a $30,000 car payment for 72 months?",
+    answer:
+      "On a $30,000 loan over 72 months, the payment is about $483.15 a month at 5% APR, $511.47 at 7% and $540.77 at 9%. Total interest is about $4,786.65, $6,825.85 and $8,935.16. These figures are for the amount financed, after your down payment and trade-in, and include no tax or fees.",
   },
   {
     question: "Should I finance the sales tax and fees or pay them upfront?",
@@ -164,6 +169,23 @@ export default function AutoLoanPage() {
             $8,000 to the loan. Paying tax and fees upfront needs $7,120 in cash at signing instead of $5,000, and saves about $399
             of interest over the 60 months.
           </p>
+
+          <h2>What if you owe more than your car is worth? (Negative equity)</h2>
+          <p>
+            If you owe more on your trade-in than it is worth, the gap is negative equity. Dealers usually add it to the new loan,
+            so you pay interest on debt from your old car. Enter the trade-in value and the amount you still owe, and the
+            calculator adds any shortfall to the amount financed.
+          </p>
+          <p>
+            Take the example above and change the amount owed on the $8,000 trade-in from $3,000 to $11,000. That leaves{" "}
+            <strong>$3,000</strong> of negative equity. The amount financed rises from $27,120 to <strong>$35,120</strong>, the 60-month payment from $537.01 to{" "}
+            <strong>$695.42</strong>, and total interest from $5,100.51 to <strong>$6,605.09</strong>.
+          </p>
+          <ul>
+            <li>Pay down the old loan or wait until you owe less before trading in, if you can.</li>
+            <li>Put more cash down to cover the shortfall instead of financing it.</li>
+            <li>Avoid stretching the term to hide the extra cost: a longer loan keeps you underwater for longer.</li>
+          </ul>
 
           <h2>Tips for a cheaper car loan</h2>
           <ul>
