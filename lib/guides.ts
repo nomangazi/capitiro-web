@@ -16,6 +16,17 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "debt-to-income-ratio",
+    title: "Debt-to-Income Ratio Explained (and How Lenders Use It)",
+    seoTitle: "Debt-to-Income Ratio Explained for Mortgages",
+    description:
+      "On an assumed $90,000 income, paying off a $400 car loan lifts the max home price by $52,260 under a 36% DTI cap. Front-end vs back-end DTI explained.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    readingMinutes: 7,
+    calculator: "home-affordability",
+  },
+  {
     slug: "pay-off-car-loan-early",
     title: "Should You Pay Off Your Car Loan Early?",
     description:
