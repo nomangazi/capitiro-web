@@ -76,15 +76,15 @@ export const calculators: CalculatorMeta[] = [
   },
   {
     slug: "auto-loan",
-    title: "Auto Loan Calculator",
+    title: "Car Payment Calculator with Trade-In & Tax",
     shortTitle: "Auto Loan",
     summary:
       "Estimate your monthly car payment with trade-in, sales tax, fees and APR, and compare 48, 60 and 72 month terms.",
     category: "Borrowing",
     icon: Car,
-    keywords: ["auto loan calculator", "car loan calculator", "car payment calculator with trade in", "car payment calculator"],
+    keywords: ["auto loan calculator", "car loan calculator", "car payment calculator with trade in", "car payment calculator", "negative equity car loan calculator"],
     published: "2026-10-16",
-    updated: "2026-10-16",
+    updated: "2026-12-03",
   },
   {
     slug: "credit-card-payoff",

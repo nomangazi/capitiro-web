@@ -248,10 +248,10 @@ export const guides: GuideMeta[] = [
   },
   {
     slug: "apr-vs-apy-aer",
-    title: "APR vs APY vs AER Explained: What's the Difference?",
-    seoTitle: "AER vs APY: Same Idea, Different Name (UK vs US)",
+    title: "AER vs APY (and APR): What's the Difference?",
+    seoTitle: "AER vs APY: Are They the Same? UK vs US Savings Rates",
     description:
-      "AER vs APY: both show what savings really earn in a year with compounding. AER is the UK name, APY the US one. A 5% rate paid monthly is 5.12%.",
+      "Are AER and APY the same? Yes: AER is the UK name and APY the US one. See why APR differs, a $10,000 example and which rate to compare.",
     published: "2026-10-22",
     updated: "2026-11-24",
     readingMinutes: 7,
