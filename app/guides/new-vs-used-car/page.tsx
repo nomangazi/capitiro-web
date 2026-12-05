@@ -25,10 +25,10 @@ const COMPARE = [
 
 /** Used-car net cost when assumed repairs are higher than the $4,500 base case. New car net cost stays $24,567.00. */
 const REPAIRS = [
-  { repairs: "$4,500 (base case)", net: "$17,415.09", gap: "$7,151.92" },
-  { repairs: "$6,500", net: "$19,415.09", gap: "$5,151.92" },
-  { repairs: "$8,500", net: "$21,415.09", gap: "$3,151.92" },
-  { repairs: "$11,651.92", net: "$24,567.00", gap: "$0.00" },
+  { repairs: "$4,500 (base case)", net: "$17,415.09", gap: "$7,151.91" },
+  { repairs: "$6,500", net: "$19,415.09", gap: "$5,151.91" },
+  { repairs: "$8,500", net: "$21,415.09", gap: "$3,151.91" },
+  { repairs: "$11,651.91", net: "$24,567.00", gap: "$0.00" },
 ];
 
 export default function Page() {
@@ -39,7 +39,7 @@ export default function Page() {
         payment either. It is the one with the lowest cost after you subtract what you can sell it for.{" "}
         <strong>
           On assumed prices of $35,000 new and $22,000 for a used version, the new car nets out at $24,567.00 over 5 years
-          against $17,415.09 for the used one, a gap of $7,151.92.
+          against $17,415.09 for the used one, a gap of $7,151.91.
         </strong>{" "}
         That result moves with the price gap, loan rates, resale values and repair bills, so this guide shows each input and
         which ones can reverse it.
@@ -49,7 +49,7 @@ export default function Page() {
       <ul>
         <li>A newer car loses more dollars of value early on, so in the example it loses $17,500 in 5 years against $8,800 for the used car.</li>
         <li>The used car&apos;s loan payment is $240.87 a month lower ($385.25 against $626.12), even at a higher assumed rate.</li>
-        <li>Repairs narrow the gap but do not close it in the base case. The used car would need $11,651.92 of repairs and maintenance, against the assumed $4,500, before the two cost the same.</li>
+        <li>Repairs narrow the gap but do not close it in the base case. The used car would need $11,651.91 of repairs and maintenance, against the assumed $4,500, before the two cost the same.</li>
         <li>Total cost means cash paid in minus resale value, not the payment. Compare cars on that figure.</li>
         <li>These are example numbers. Your price gap, rate, warranty and the specific car decide your own answer.</li>
       </ul>
@@ -99,7 +99,7 @@ export default function Page() {
       <ul>
         <li><strong>New car:</strong> $3,000 down leaves $32,000 to finance. At 6.5% over 60 months the payment is $626.12, so payments total $37,567.00 and interest is $5,567.00.</li>
         <li><strong>New car net cost:</strong> $3,000 + $37,567.00 + $1,500 repairs = $42,067.00 spent, less $17,500 resale = $24,567.00.</li>
-        <li><strong>Used car:</strong> $3,000 down leaves $19,000 to finance. At 8% over 60 months the payment is $385.25, so payments total $23,115.09 and interest is $4,115.09.</li>
+        <li><strong>Used car:</strong> $3,000 down leaves $19,000 to finance. At 8% over 60 months the payment is $385.25 (rounded to the cent), so payments total $23,115.09 and interest is $4,115.09.</li>
         <li><strong>Used car net cost:</strong> $3,000 + $23,115.09 + $4,500 repairs = $30,615.09 spent, less $13,200 resale = $17,415.09.</li>
       </ul>
       <p>
@@ -141,7 +141,7 @@ export default function Page() {
       </table>
       <p>
         Other changes also shift the result. If the new car were worth only $14,000 after 5 years, its net cost would rise to
-        $28,067.00. If it held $21,000, it would fall to $21,067.00, which would shrink the gap to $3,651.92. A cheap
+        $28,067.00. If it held $21,000, it would fall to $21,067.00, which would shrink the gap to $3,651.91. A cheap
         manufacturer or dealer loan rate on the new car, or a high rate on the used one, would also move the balance. Make sure
         any special rate applies to the car and price you actually negotiate.
       </p>
@@ -168,7 +168,7 @@ export default function Page() {
       <h2>FAQ</h2>
       <h3>Is it cheaper to buy a new or used car?</h3>
       <p>
-        In the example, the used car is cheaper by $7,151.92 over 5 years. That is not a rule. It depends on the price gap,
+        In the example, the used car is cheaper by $7,151.91 over 5 years. That is not a rule. It depends on the price gap,
         interest rates, resale values and repair costs for the cars you are considering.
       </p>
       <h3>Does a new car always lose more value?</h3>
