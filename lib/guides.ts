@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "new-vs-used-car",
+    title: "New vs Used Car: Total Cost Over 5 Years",
+    description:
+      "On assumed prices of $35,000 new and $22,000 used, the new car nets $24,567.00 over 5 years against $17,415.09 for the used one: $7,151.91 more.",
+    published: "2026-12-05",
+    updated: "2026-12-05",
+    readingMinutes: 7,
+    calculator: "auto-loan",
+  },
+  {
     slug: "debt-to-income-ratio",
     title: "Debt-to-Income Ratio Explained (and How Lenders Use It)",
     seoTitle: "Debt-to-Income Ratio Explained for Mortgages",
