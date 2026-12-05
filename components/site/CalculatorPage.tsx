@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CalendarDays, CheckCircle2, Lock } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { AdSlot } from "@/components/ads/AdSlot";
+import { CalculatorUsageTracker } from "@/components/analytics/CalculatorUsageTracker";
 import { calculatorPath, getCalculator, getRelatedCalculators } from "@/lib/calculators";
 import { formatDate } from "@/lib/dates";
 import { calculatorJsonLd, faqJsonLd, type FaqItem } from "@/lib/seo";
@@ -73,7 +74,7 @@ export function CalculatorPage({ slug, intro, calculator, article, faqs }: Calcu
       </div>
 
       <div className="container mt-8 space-y-12">
-        {calculator}
+        <CalculatorUsageTracker slug={slug}>{calculator}</CalculatorUsageTracker>
 
         <AdSlot />
 
