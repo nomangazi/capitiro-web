@@ -65,7 +65,7 @@ Rules of thumb:
 - Pinning at a steady pace beats bursts. Never post more than 5 new pins in a day.
 - When a new guide ships, post its pin within a week.
 
-### 1.5 Pin entries: guides (23)
+### 1.5 Pin entries: guides (25)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination: `https://www.capitiro.com/guides/<slug>`.
 
@@ -236,6 +236,13 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Destination: https://www.capitiro.com/guides/fixed-vs-variable-rate-mortgage
 - Title: Fixed vs Variable Rate Mortgage: Which Is Better?
 - Description: On a $300,000 30-year loan, a fixed 6.5% costs $1,896 a month and a variable loan starting at an assumed 5.5% costs $1,703. If the variable rate rises 2 points after 5 years, the payment jumps to $2,050 and total interest ends up $34,517 higher than fixed. The variable loan only wins if its rate averages below about 6.85% after year 5. US ARMs, UK fixes and trackers, and EU Euribor loans explained. Assumed rates, not advice.
+
+#### The true monthly cost of owning a home
+- Board: Mortgage and Home Buying Tips
+- Image: https://www.capitiro.com/pin/guides/true-cost-of-owning-a-home
+- Destination: https://www.capitiro.com/guides/true-cost-of-owning-a-home
+- Title: The True Monthly Cost of Owning a Home (Tax, Insurance, Upkeep)
+- Description: On an assumed $400,000 home with 20% down, principal and interest is $2,022.62 a month, but adding property tax, insurance, HOA dues, utilities and maintenance at the common 1% a year guideline brings the all-in cost to $3,322.62 (or $3,655.95 at 2%). Reserving $633 a month for upkeep and utilities cuts the price a $120,000 income supports under the 28% guideline from $400,000 to about $327,789. See the line-item budget, and how to plan for it. Assumed figures, not advice.
 
 ### 1.6 Pin entries: calculators (8)
 

@@ -26,6 +26,17 @@ export const guides: GuideMeta[] = [
     calculator: "auto-loan",
   },
   {
+    slug: "true-cost-of-owning-a-home",
+    title: "The True Monthly Cost of Owning a Home (Tax, Insurance, Upkeep)",
+    seoTitle: "True Cost of Owning a Home: Monthly Budget",
+    description:
+      "On an assumed $400,000 home, a $2,023 principal and interest payment becomes $3,323 a month once tax, insurance, HOA, upkeep and utilities are added.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    readingMinutes: 7,
+    calculator: "home-affordability",
+  },
+  {
     slug: "new-vs-used-car",
     title: "New vs Used Car: Total Cost Over 5 Years",
     description:
