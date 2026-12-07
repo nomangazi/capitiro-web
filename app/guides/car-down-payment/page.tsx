@@ -154,7 +154,7 @@ export default function Page() {
 
       <h2>What about UK and EU deals?</h2>
       <p>
-        In the UK, car finance such as hire purchase (HP) and personal contract purchase (PCP) usually asks for a deposit, and
+        In the UK, car finance such as hire purchase (HP) and personal contract purchase (PCP) often asks for a deposit, and
         you should check the lender&apos;s terms for the minimum. With PCP, a deposit lowers the amount financed, and the final
         &quot;balloon&quot; payment is set separately, so read the agreement before relying on a percentage rule. Deposit
         rules, lender requirements and consumer protections differ across the UK and EU countries, so treat the US examples here
