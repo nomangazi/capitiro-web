@@ -65,7 +65,7 @@ Rules of thumb:
 - Pinning at a steady pace beats bursts. Never post more than 5 new pins in a day.
 - When a new guide ships, post its pin within a week.
 
-### 1.5 Pin entries: guides (22)
+### 1.5 Pin entries: guides (23)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination: `https://www.capitiro.com/guides/<slug>`.
 
@@ -187,6 +187,13 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Destination: https://www.capitiro.com/guides/car-loan-48-vs-72-months
 - Title: Car Loan: 48 vs 72 Months, the Real Cost
 - Description: On a $30,000 loan at 7% APR, a 72-month term costs $2,343.26 more interest than 48 months, though the payment is $206.92 lower. See the numbers for 36 to 84 months, the negative equity risk and how to choose.
+
+#### How big a car down payment?
+- Board: Debt Payoff and Credit Card Help
+- Image: https://www.capitiro.com/pin/guides/car-down-payment
+- Destination: https://www.capitiro.com/guides/car-down-payment
+- Title: How Big a Car Down Payment Should You Make? 0% vs 20% Compared
+- Description: On an assumed $30,000 car at 7% over 60 months, putting 20% down instead of nothing lowers the payment by $118.81 a month and saves $1,128.43 of interest. See 0%, 10%, 20% and 30% side by side, the negative equity risk and how to decide.
 
 #### Pay off your car loan early?
 - Board: Debt Payoff and Credit Card Help

@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "car-down-payment",
+    title: "How Big a Car Down Payment Should You Make?",
+    description:
+      "On an assumed $30,000 car at 7% over 60 months, 20% down cuts the payment by $118.81 and interest by $1,128.43 versus nothing down. How to decide.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    readingMinutes: 7,
+    calculator: "auto-loan",
+  },
+  {
     slug: "new-vs-used-car",
     title: "New vs Used Car: Total Cost Over 5 Years",
     description:
