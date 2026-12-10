@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "upside-down-car-loan",
+    title: "Upside-Down Car Loan: Negative Equity Explained",
+    description:
+      "Rolling $4,000 of negative equity into a $30,000 car loan at 7% adds $79.20 a month over 60 months and $752.29 of interest. How to get out.",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    readingMinutes: 7,
+    calculator: "auto-loan",
+  },
+  {
     slug: "car-down-payment",
     title: "How Big a Car Down Payment Should You Make?",
     description:
