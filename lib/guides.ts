@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "roth-vs-traditional-401k",
+    title: "Roth vs Traditional 401(k): Which Saves More Tax?",
+    description:
+      "Same take-home pay, same 7% return: a Roth and a traditional 401(k) tie at $475,789 after tax if your rate stays at 22%. See when each one wins.",
+    published: "2026-12-12",
+    updated: "2026-12-12",
+    readingMinutes: 7,
+    calculator: "retirement",
+  },
+  {
     slug: "upside-down-car-loan",
     title: "Upside-Down Car Loan: Negative Equity Explained",
     description:
