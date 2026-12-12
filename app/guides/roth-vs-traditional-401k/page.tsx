@@ -8,7 +8,7 @@ const guide = getGuide(SLUG);
 
 export const metadata = buildMetadata({ title: guide.seoTitle ?? guide.title, description: guide.description, path: guidePath(SLUG), type: "article", published: guide.published, modified: guide.updated });
 
-/** $6,000 a year of pre-tax pay for 30 years at 7%. Traditional invests $6,000; Roth invests $4,680 after an assumed 22% tax. Balances: $609,986 and $475,789. */
+/** $6,000 a year of pre-tax pay for 30 years at 7%. Traditional invests $6,000; Roth invests $4,680 after an assumed 22% tax. Balances: $609,985 and $475,789. */
 const OUTCOMES = [
   { rate: "12%", trad: "$536,787", roth: "$475,789", result: "Traditional ahead by $60,999" },
   { rate: "22% (same as now)", trad: "$475,789", roth: "$475,789", result: "Tie" },
@@ -45,7 +45,7 @@ export default function Page() {
           month. The 22% current rate and the retirement rates of 12%, 22%, 24% and 32% are example assumptions, not
           bracket thresholds, and they ignore state tax and the effect of withdrawals on your bracket. Figures were calculated
           with the same maths as the <Link href="/calculators/compound-interest">compound interest calculator</Link> and are
-          rounded to the nearest dollar.
+          rounded to the nearest dollar; differences are worked out before rounding.
         </small>
       </p>
 
@@ -119,7 +119,7 @@ export default function Page() {
       <p>
         Compare like with like. Suppose you set aside $6,000 a year of pay. In a traditional 401(k), all $6,000 goes in. In a
         Roth 401(k), you pay tax first. At a 22% rate that leaves $6,000 × (1 − 0.22) = $4,680 to invest. Over 30 years at 7%,
-        the traditional account grows to $609,986 and the Roth account to $475,789. The Roth balance looks smaller, but it is
+        the traditional account grows to $609,985 and the Roth account to $475,789. The Roth balance looks smaller, but it is
         all yours. The traditional balance is only partly yours, because tax is still due.
       </p>
       <table>
@@ -143,7 +143,7 @@ export default function Page() {
         </tbody>
       </table>
       <p>
-        The traditional figures take the $609,986 balance and remove the tax rate. At 22%, tax would be $134,197, leaving
+        The traditional figures take the $609,985 balance and remove the tax rate. At 22%, tax would be $134,197, leaving
         $475,789, the same as the Roth. So neither type is better by itself. The better one is the one taxed at the lower rate.
         Try your own numbers in the <Link href="/calculators/compound-interest">compound interest calculator</Link>.
       </p>
