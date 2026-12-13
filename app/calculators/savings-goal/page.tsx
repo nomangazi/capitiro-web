@@ -158,7 +158,7 @@ export default function SavingsGoalPage() {
             <li>
               <strong>Mixing up rate types:</strong> enter the account&apos;s quoted rate (APY in the US, AER in the UK). The calculator
               compounds monthly, so using an APY or AER makes the result very slightly optimistic. Ignore any bonus rate that lasts only
-              a few months.
+              a few months. See the <a href="/guides/apr-vs-apy-aer">AER vs APY guide</a> for how the rate types differ.
             </li>
           </ul>
 

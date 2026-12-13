@@ -311,11 +311,11 @@ export const guides: GuideMeta[] = [
   {
     slug: "isa-vs-sipp",
     title: "ISA vs SIPP: Which Is Better for Your Retirement Savings?",
-    seoTitle: "ISA vs SIPP: Which Is Better for Retirement?",
+    seoTitle: "ISA vs SIPP: Can You Have Both, and Which Is Better?",
     description:
-      "ISA vs SIPP compared: tax relief, access, limits and a worked example of £400 a month over 25 years, with the tax on SIPP withdrawals included.",
+      "Can you have an ISA and a SIPP? Yes. Compare tax relief, access and limits, which ISA types fit alongside a SIPP, and £400 a month over 25 years.",
     published: "2026-10-19",
-    updated: "2026-10-19",
+    updated: "2026-12-13",
     readingMinutes: 8,
     calculator: "retirement",
   },
@@ -337,7 +337,7 @@ export const guides: GuideMeta[] = [
     description:
       "Real vs nominal returns explained: the exact formula, why 7% becomes 3.88% after 3% inflation, and what $10,000 is worth in today's money after 30 years.",
     published: "2026-10-16",
-    updated: "2026-10-16",
+    updated: "2026-12-13",
     readingMinutes: 7,
     calculator: "inflation",
   },
@@ -387,9 +387,9 @@ export const guides: GuideMeta[] = [
     title: "How a 1% Fee Eats Your Returns (With Real Numbers)",
     seoTitle: "How Much Does a 1% Fee Cost Over 30 Years?",
     description:
-      "A 1% fee costs $209,392 (25.8%) of a $100,000 investment over 30 years at 7%. See 0.25%, 1% and 2% fees over 20, 30 and 40 years, and how to cut them.",
+      "A 1% fee costs $209,392 (25.8%) of a $100,000 investment over 30 years at 7%. Compare 0.25%, 1% and 2% fees, a flat fee vs 1%, and how to cut them.",
     published: "2026-10-16",
-    updated: "2026-11-24",
+    updated: "2026-12-13",
     readingMinutes: 9,
     calculator: "compound-interest",
   },

@@ -292,7 +292,8 @@ export default function Page() {
         APY includes the effect of compounding, so use it to compare savings products. APR is a stated annual rate that leaves
         compounding out, so it understates what a savings account actually pays. If you enter a rate into a calculator
         with monthly compounding, you are treating it as a nominal rate: 4% compounded monthly gives a 4.07% APY, or $407 of
-        interest on $10,000 in a year instead of $400.
+        interest on $10,000 in a year instead of $400. UK banks quote the same measure as AER, see the{" "}
+        <Link href="/guides/apr-vs-apy-aer">AER vs APY guide</Link>.
       </p>
 
       <p>

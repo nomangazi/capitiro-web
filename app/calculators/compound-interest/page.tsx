@@ -106,7 +106,8 @@ export default function CompoundInterestPage() {
           </table>
           <p>
             US banks quote APY, UK banks quote AER and many other European banks quote an effective annual rate. All of these already include compounding. If you only know one of them,
-            choose yearly compounding and enter it as the rate.
+            choose yearly compounding and enter it as the rate. The{" "}
+            <a href="/guides/apr-vs-apy-aer">AER vs APY guide</a> explains how the terms compare.
           </p>
 
           <h2>How much do time and rate change the result?</h2>
