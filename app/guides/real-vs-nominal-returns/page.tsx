@@ -154,6 +154,10 @@ export default function Page() {
         buying power would take about 72 years.
       </p>
       <p>
+        If inflation rises to 5%, the same 4% account loses ground: 1.04 ÷ 1.05 − 1 = −0.95%. After 10 years the $14,802 buys what only
+        $9,087 buys today, a real loss of $913 even though the balance grew.
+      </p>
+      <p>
         If the rate falls below inflation, the real return turns negative. An account paying 2% against 3% inflation grows from
         $10,000 to $12,190 in 10 years, which buys what only $9,070 buys today. Savings accounts still do an important job for
         emergency money and short-term goals, but over decades the gap between nominal and real matters.

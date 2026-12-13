@@ -369,6 +369,56 @@ export default function Page() {
         returns, and a low fee does not guarantee good ones. Fees matter because the rate you pay is known in advance, while returns are not.
       </p>
 
+      <h2>Is paying 1% a year worth it compared with a flat fee?</h2>
+      <p>
+        A percentage fee grows as your balance grows, while a flat fee stays the same. Here is $100,000 at 7% gross growth with no fee,
+        a 1% fee, and a flat fee of $1,000 a year taken in equal monthly amounts. Both fees cost $1,000 in the first year:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Years</th>
+            <th>No fee</th>
+            <th>1% fee</th>
+            <th>Lost to 1% fee</th>
+            <th>$1,000 a year flat fee</th>
+            <th>Lost to flat fee</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10</td>
+            <td>$200,966</td>
+            <td>$181,940</td>
+            <td>$19,026 (9.5%)</td>
+            <td>$186,542</td>
+            <td>$14,424 (7.2%)</td>
+          </tr>
+          <tr>
+            <td>20</td>
+            <td>$403,874</td>
+            <td>$331,020</td>
+            <td>$72,854 (18.0%)</td>
+            <td>$360,463</td>
+            <td>$43,411 (10.7%)</td>
+          </tr>
+          <tr>
+            <td>30</td>
+            <td>$811,650</td>
+            <td>$602,258</td>
+            <td>$209,392 (25.8%)</td>
+            <td>$709,985</td>
+            <td>$101,665 (12.5%)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        After 30 years the 1% fee is taking about $6,000 a year, because it is charged on a much larger balance, while the flat fee
+        is still $1,000. Whether 1% is worth it depends on what you get for it. If the service helps you save more, avoid costly
+        mistakes or handle tax better, that value has to be weighed against a cost of this size. If you would invest the same way on
+        your own, a low-cost fund or a flat fee usually leaves you with more.
+      </p>
+
       <h2>How should you decide?</h2>
       <ul>
         <li><strong>Long horizon, regular saving:</strong> fees matter most here, so prioritise low-cost options for the core of your portfolio.</li>
@@ -403,6 +453,11 @@ export default function Page() {
         At a 7% gross return, a 1% annual fee costs 25.8% of the final balance over 30 years. $100,000 grows to $602,258 instead of
         $811,650, a loss of $209,392. The loss scales with the amount: on $10,000 it is $20,939 ($60,226 instead of $81,165). With
         $500 a month the final balance is $502,258 instead of $609,985, a loss of $107,727 (17.7%).
+      </p>
+      <h3>Is paying 1 percent a year actually worth it?</h3>
+      <p>
+        Only if the service adds more than it costs. On $100,000 at 7% over 30 years, a 1% fee costs $209,392, against $101,665 for a flat
+        $1,000 a year. Compare what you get, such as planning, tax help or support in a downturn, with that cost.
       </p>
       <h3>Does a 1% fee mean I lose 1% of my money?</h3>
       <p>

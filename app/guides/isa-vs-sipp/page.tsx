@@ -75,6 +75,27 @@ export default function Page() {
         </tbody>
       </table>
 
+      <h2>Can you have a SIPP and an ISA at the same time?</h2>
+      <p>
+        Yes. A SIPP and an ISA are separate accounts with separate allowances, so you can hold both and pay into both in the same tax
+        year. Paying into one does not use up the allowance of the other. Many people use a SIPP or workplace pension for long-term
+        retirement saving and an ISA for money they may want sooner.
+      </p>
+      <p>
+        The £20,000 ISA allowance is shared across all the ISA types you hold, and you can pay into more than one ISA in the same tax year
+        as long as the total stays within the limit. The main types that sit alongside a SIPP are:
+      </p>
+      <ul>
+        <li><strong>Stocks &amp; Shares ISA:</strong> invested in funds and shares like a SIPP, but you can take money out at any time. This is the ISA most often compared with a SIPP.</li>
+        <li><strong>Cash ISA:</strong> tax-free interest on savings. It suits emergency money and short-term goals rather than long-term growth.</li>
+        <li>
+          <strong>Lifetime ISA:</strong> for people aged 18 to 39 when they open it. You can pay in up to £4,000 a year, which counts toward
+          the £20,000, and the government adds a 25% bonus. It is meant for a first home or for use after age 60, and other withdrawals
+          usually lose 25% of the amount taken out. See the{" "}
+          <a href="https://www.gov.uk/lifetime-isa" target="_blank" rel="noopener noreferrer">Lifetime ISA rules on GOV.UK</a>.
+        </li>
+      </ul>
+
       <h2>How much can you put into each one?</h2>
       <p>
         The ISA allowance is <strong>£20,000 per tax year</strong>, shared across all your ISAs, and unused allowance does not roll
@@ -233,6 +254,24 @@ export default function Page() {
       <p>
         To see how your own numbers play out, try the <Link href="/calculators/retirement">retirement calculator</Link> with your
         age, contributions and expected return, then test different growth rates.
+      </p>
+
+      <h2>Frequently asked questions</h2>
+      <h3>Can I have a SIPP and an ISA?</h3>
+      <p>
+        Yes. They have separate allowances, so you can pay into both in the same tax year: up to £20,000 across your ISAs, and pension
+        saving within your earnings and the £60,000 annual allowance.
+      </p>
+      <h3>Can you transfer a SIPP into an ISA?</h3>
+      <p>
+        Not directly. Money can only leave a SIPP from the minimum pension age, which is 55 now and rises to 57 on 6 April 2028. Usually
+        up to 25% comes out tax-free and the rest is taxed as income. You can then pay what you take out into an ISA, within the £20,000
+        yearly allowance.
+      </p>
+      <h3>Which should I fill first, an ISA or a SIPP?</h3>
+      <p>
+        Take any employer pension match first. After that, it depends on when you need the money and your tax rate now compared with in
+        retirement, as set out in the steps above.
       </p>
 
       <p>
