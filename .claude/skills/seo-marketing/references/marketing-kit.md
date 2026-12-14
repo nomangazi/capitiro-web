@@ -65,7 +65,7 @@ Rules of thumb:
 - Pinning at a steady pace beats bursts. Never post more than 5 new pins in a day.
 - When a new guide ships, post its pin within a week.
 
-### 1.5 Pin entries: guides (25)
+### 1.5 Pin entries: guides (27)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination: `https://www.capitiro.com/guides/<slug>`.
 
@@ -243,6 +243,20 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Destination: https://www.capitiro.com/guides/true-cost-of-owning-a-home
 - Title: The True Monthly Cost of Owning a Home (Tax, Insurance, Upkeep)
 - Description: On an assumed $400,000 home with 20% down, principal and interest is $2,022.62 a month, but adding property tax, insurance, HOA dues, utilities and maintenance at the common 1% a year guideline brings the all-in cost to $3,322.62 (or $3,655.95 at 2%). Reserving $633 a month for upkeep and utilities cuts the price a $120,000 income supports under the 28% guideline from $400,000 to about $327,789. See the line-item budget, and how to plan for it. Assumed figures, not advice.
+
+#### How long to become a millionaire?
+- Board: Investing and Compound Interest for Beginners
+- Image: https://www.capitiro.com/pin/guides/how-long-to-become-a-millionaire
+- Destination: https://www.capitiro.com/guides/how-long-to-become-a-millionaire
+- Title: How Long to Become a Millionaire? $1,000 a Month = 30 Years
+- Description: At an assumed 6% a year, investing $1,000 a month reaches $1,000,000 in 30 years, while $500 a month takes 40 years 1 month. See the years to $1 million for $250 to $2,000 a month at 4% to 10%, the monthly amount needed for 20, 30 or 40 years, and why $1 million in 30 years has the buying power of about $411,987 today at an assumed 3% inflation. Illustrative rates, not guaranteed.
+
+#### How to save $10,000 in a year
+- Board: Saving Money and Budget Goals
+- Image: https://www.capitiro.com/pin/guides/how-to-save-10000-in-a-year
+- Destination: https://www.capitiro.com/guides/how-to-save-10000-in-a-year
+- Title: How to Save $10,000 in a Year: Monthly, Weekly and Daily Amounts
+- Description: To save $10,000 in a year you need $833.33 a month, $192.31 a week or $27.40 a day, ignoring interest. At an assumed 4% savings rate the monthly amount drops to $818.17, and starting with $1,000 already saved lowers it to $733.02. See the amounts for 6, 12, 18 and 24 months, a hypothetical budget that finds the money, and where to keep it safely. Same math in £ and €.
 
 ### 1.6 Pin entries: calculators (8)
 
