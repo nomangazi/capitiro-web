@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "how-to-save-10000-in-a-year",
+    title: "How to Save $10,000 in a Year: A Monthly Plan",
+    description:
+      "To save $10,000 in a year, set aside $833.33 a month, $192.31 a week or $27.40 a day at 0%. An assumed 4% savings rate trims it to $818.17 a month.",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readingMinutes: 6,
+    calculator: "savings-goal",
+  },
+  {
     slug: "roth-vs-traditional-401k",
     title: "Roth vs Traditional 401(k): Which Saves More Tax?",
     description:
