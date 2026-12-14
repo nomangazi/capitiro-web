@@ -29,8 +29,8 @@ a "how to decide" section and links to 1–2 calculators. After publishing, make
 | ✅ 19 | How mortgage rates change how much house you can afford | Debt-to-income ratio explained (and how lenders use it) | home-affordability, mortgage |
 | ✅ 20 | New vs used car: total cost over 5 years | How big a car down payment should you make? | auto-loan |
 | ✅ 21 | The true monthly cost of owning a home (tax, insurance, upkeep) | Upside-down car loan: negative equity explained | home-affordability, auto-loan |
-| 22 | Roth vs traditional 401(k) | How long to become a millionaire? | retirement, compound-interest |
-| 23 | How to save $10,000 in a year | — | savings-goal |
+| ✅ 22 | Roth vs traditional 401(k) | How long to become a millionaire? | retirement, compound-interest |
+| ✅ 23 | How to save $10,000 in a year | — | savings-goal |
 
 Added from Search Console demand (not a calendar week): "Mortgage Payment With Taxes, Insurance and PMI (PITI) Explained" (`/guides/mortgage-payment-with-taxes-insurance-pmi`, 2026-11-24), targeting "mortgage calculator with pmi and taxes", "mortgage calculator with tax and pmi" and "pmi payment".
 
