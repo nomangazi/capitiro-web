@@ -256,7 +256,7 @@ export default function Page() {
       </p>
       <h3>How much would I save at $200 a week?</h3>
       <p>
-        $200 a week for 52 weeks is $10,400 before interest, so you pass $10,000 slightly before the year ends.
+        $200 a week for 52 weeks is $10,400 before interest, so you reach $10,000 at week 50, about two weeks before the year ends.
       </p>
       <h3>Is the interest taxable?</h3>
       <p>
