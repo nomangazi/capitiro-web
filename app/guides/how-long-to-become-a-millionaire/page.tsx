@@ -132,7 +132,7 @@ export default function Page() {
       <p>
         Take $1,000 a month for 30 years at an assumed 6%. You contribute $360,000 in total. The balance ends at about
         $1,004,515, so growth is about $644,515, or 64.2% of the final balance. That growth is why the target is reachable at all:
-        about two thirds of the final figure is interest earned on earlier interest, not money you paid in. The{" "}
+        almost two thirds of the final figure is interest, not money you paid in. The{" "}
         <Link href="/guides/how-much-will-500-a-month-grow">guide to what $500 a month grows to</Link> walks through the same
         idea at a lower amount.
       </p>
