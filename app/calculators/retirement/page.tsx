@@ -150,7 +150,7 @@ export default function RetirementPage() {
             The projection works the same in every country, but the account you use changes how much you keep after tax.
           </p>
           <ul>
-            <li><strong>US:</strong> a 401(k) often comes with an employer match, and an IRA is open to most earners. Traditional accounts defer tax until withdrawal, while Roth versions are funded with after-tax money.</li>
+            <li><strong>US:</strong> a 401(k) often comes with an employer match, and an IRA is open to most earners. Traditional accounts defer tax until withdrawal, while Roth versions are funded with after-tax money. Our <a href="/guides/401k-vs-ira">401(k) vs IRA guide</a> covers which one to fund first.</li>
             <li><strong>UK:</strong> workplace pensions add employer contributions and tax relief, a SIPP offers a self-directed pension, and an ISA lets investments grow free of UK tax.</li>
             <li><strong>EU:</strong> systems vary a lot by country, with a mix of state, occupational and private pensions. Check your national rules.</li>
           </ul>

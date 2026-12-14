@@ -202,7 +202,9 @@ export default function Page() {
       <p>
         The trap is that only 1% of the balance goes to principal. On $5,000 at 24%, the first $150 minimum pays $100 of interest and
         just $50 of debt. If you instead keep paying that same $150 every month, you finish in 56 months with $3,322 in interest,
-        instead of 234 months and $8,887. <strong>Paying the first minimum as a fixed amount cuts the time by about 15 years.</strong>
+        instead of 234 months and $8,887. <strong>Paying the first minimum as a fixed amount cuts the time by about 15 years.</strong>{" "}
+        Our guide to <Link href="/guides/minimum-payment-trap">the minimum payment trap</Link> explains why the minimum shrinks
+        and how fixed payments change the result.
       </p>
 
       <h2>What monthly payment clears the debt in 12, 24 or 36 months?</h2>
