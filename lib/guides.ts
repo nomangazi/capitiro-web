@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "how-long-to-become-a-millionaire",
+    title: "How Long to Become a Millionaire? Years by Amount",
+    description:
+      "At an assumed 6% a year, $1,000 a month reaches $1,000,000 in 30 years and $500 a month in 40 years 1 month. See the full table by rate.",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readingMinutes: 7,
+    calculator: "compound-interest",
+  },
+  {
     slug: "roth-vs-traditional-401k",
     title: "Roth vs Traditional 401(k): Which Saves More Tax?",
     description:
