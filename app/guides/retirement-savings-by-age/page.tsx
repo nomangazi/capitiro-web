@@ -89,7 +89,8 @@ export default function Page() {
       </table>
       <p>
         Count the money in retirement accounts such as a 401(k) or IRA, plus other savings you have set aside for retirement. Do not
-        count your home equity or the emergency fund.
+        count your home equity or the emergency fund. If you are deciding where new savings should go, see{" "}
+        <Link href="/guides/401k-vs-ira">401(k) vs IRA: which to fund first</Link>.
       </p>
 
       <h2>Are these benchmarks right for everyone?</h2>

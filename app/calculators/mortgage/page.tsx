@@ -88,7 +88,8 @@ export default function MortgagePage() {
             about <strong>$2,023 per month</strong>. Add 1.1% property tax ($367/month) and $1,500/year insurance ($125/month) and
             the full payment is roughly <strong>$2,514</strong>. Over 30 years you would pay around $408,000 in interest — more than
             the original loan. Not sure which price to aim for? Start with our guide on{" "}
-            <a href="/guides/how-much-house-can-i-afford">how much house you can afford</a>.
+            <a href="/guides/how-much-house-can-i-afford">how much house you can afford</a>, or compare the{" "}
+            <a href="/guides/rent-vs-buy">full cost of renting vs buying</a>.
           </p>
 
           <h2>How much do the rate and term change your payment?</h2>
@@ -167,6 +168,7 @@ export default function MortgagePage() {
             <li><strong>Put more down.</strong> Reaching 20% removes PMI and shrinks the loan.</li>
             <li><strong>Improve your credit score</strong> before applying — even 0.25% lower interest saves thousands.</li>
             <li><strong>Compare lenders.</strong> Rates and fees vary; get at least three Loan Estimates.</li>
+            <li><strong>Weigh discount points.</strong> One point costs 1% of the loan to lower the rate, and it only pays off if you keep the loan long enough. See <a href="/guides/mortgage-points">whether mortgage points are worth it</a>.</li>
             <li><strong>Shop insurance</strong> and appeal your property tax assessment if it looks high.</li>
             <li><strong>Pay extra principal</strong> when you can. An extra $200 a month on the $320,000 loan above cuts about $105,000 of interest and finishes about 6 years and 7 months early. See our <a href="/guides/extra-mortgage-payments">extra mortgage payments guide</a> or the <a href="/calculators/loan-amortization">loan amortization calculator</a>.</li>
             <li><strong>Refinance only if it pays off.</strong> Closing costs must be recovered through lower payments, so check the <a href="/guides/refinance-break-even">refinance break-even point</a> first.</li>

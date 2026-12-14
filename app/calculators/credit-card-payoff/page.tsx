@@ -104,7 +104,8 @@ export default function CreditCardPayoffPage() {
           </table>
           <p>
             Many issuers set the minimum at interest plus 1% of the balance. On this card that is about $175 in month one, and it
-            shrinks as the balance falls, so the debt lingers. A fixed payment avoids that trap.
+            shrinks as the balance falls, so the debt lingers. A fixed payment avoids that trap, as our guide to the{" "}
+            <a href="/guides/minimum-payment-trap">credit card minimum payment trap</a> shows.
           </p>
 
           <h2>Does a lower APR or a balance transfer help?</h2>

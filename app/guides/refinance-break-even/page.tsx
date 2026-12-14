@@ -203,7 +203,8 @@ export default function Page() {
         One discount point costs 1% of the loan, which is $3,104 on this balance. Suppose that point cuts the rate from 6.25% to 6.0%
         (an illustration; real pricing varies by lender and day). The payment would fall from $1,911 to $1,861, a $50 saving, so the
         point takes about 62 months, or just over five years, to pay for itself. Points suit people who are sure they will stay
-        for many years.
+        for many years. Our guide to <Link href="/guides/mortgage-points">whether mortgage points are worth paying</Link> works
+        through the break-even on a $400,000 loan.
       </p>
 
       <h2>What about rolling closing costs into the loan?</h2>

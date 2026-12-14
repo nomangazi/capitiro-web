@@ -239,6 +239,10 @@ export default function Page() {
         <li><strong>Closing costs</strong>, typically a few percent of the price, paid on top of the down payment.</li>
         <li><strong>An emergency fund:</strong> keep three to six months of expenses after closing. Our <Link href="/calculators/savings-goal">savings goal calculator</Link> can help you plan it.</li>
       </ul>
+      <p>
+        Once these costs are added up, renting can come out cheaper than it looks. Our{" "}
+        <Link href="/guides/rent-vs-buy">rent vs buy comparison</Link> sets the full cost of owning against renting over 7 years.
+      </p>
 
       <h2>Outside the US</h2>
       <p>
