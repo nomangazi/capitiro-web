@@ -31,6 +31,10 @@ a "how to decide" section and links to 1–2 calculators. After publishing, make
 | ✅ 21 | The true monthly cost of owning a home (tax, insurance, upkeep) | Upside-down car loan: negative equity explained | home-affordability, auto-loan |
 | ✅ 22 | Roth vs traditional 401(k) | How long to become a millionaire? | retirement, compound-interest |
 | ✅ 23 | How to save $10,000 in a year | — | savings-goal |
+| 24 | How much interest will I pay on a mortgage? | Mortgage recast vs refinance | mortgage, loan-amortization, refinance |
+| 25 | Pay off debt or invest? | How much house can I afford on a $100k salary? | credit-card-payoff, compound-interest, home-affordability |
+| 26 | Home equity loan vs HELOC | How much interest on a $30,000 car loan? | loan-amortization, auto-loan |
+| 27 | Daily vs monthly compounding: does it matter? | How much do I need to retire at 55? | compound-interest, retirement |
 
 Added from Search Console demand (not a calendar week): "Mortgage Payment With Taxes, Insurance and PMI (PITI) Explained" (`/guides/mortgage-payment-with-taxes-insurance-pmi`, 2026-11-24), targeting "mortgage calculator with pmi and taxes", "mortgage calculator with tax and pmi" and "pmi payment".
 

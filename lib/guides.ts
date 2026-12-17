@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "how-much-interest-on-a-mortgage",
+    title: "How Much Interest Will I Pay on a Mortgage?",
+    description:
+      "On a $300,000 mortgage at an assumed 6.5% over 30 years you pay $382,633 in interest, or $170,398 over 15 years. See totals by rate and how to cut it.",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    readingMinutes: 6,
+    calculator: "mortgage",
+  },
+  {
     slug: "how-long-to-become-a-millionaire",
     title: "How Long to Become a Millionaire? Years by Amount",
     description:
