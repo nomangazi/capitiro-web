@@ -65,7 +65,7 @@ Rules of thumb:
 - Pinning at a steady pace beats bursts. Never post more than 5 new pins in a day.
 - When a new guide ships, post its pin within a week.
 
-### 1.5 Pin entries: guides (27)
+### 1.5 Pin entries: guides (28)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination: `https://www.capitiro.com/guides/<slug>`.
 
@@ -257,6 +257,13 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Destination: https://www.capitiro.com/guides/how-to-save-10000-in-a-year
 - Title: How to Save $10,000 in a Year: Monthly, Weekly and Daily Amounts
 - Description: To save $10,000 in a year you need $833.33 a month, $192.31 a week or $27.40 a day, ignoring interest. At an assumed 4% savings rate the monthly amount drops to $818.17, and starting with $1,000 already saved lowers it to $733.02. See the amounts for 6, 12, 18 and 24 months, a hypothetical budget that finds the money, and where to keep it safely. Same math in £ and €.
+
+#### How much interest on a mortgage
+- Board: Mortgage and Home Buying Tips
+- Image: https://www.capitiro.com/pin/guides/how-much-interest-on-a-mortgage
+- Destination: https://www.capitiro.com/guides/how-much-interest-on-a-mortgage
+- Title: How Much Interest Will I Pay on a Mortgage? (Real Numbers)
+- Description: On a $300,000 mortgage at an assumed 6.5% over 30 years, you pay about $382,633 in interest, compared with $170,398 over 15 years. See total interest at 5%, 6% and 7%, why $1,625 of the first $1,896 payment is interest, and how an extra $200 a month saves about $103,449 and finishes 83 months sooner.
 
 ### 1.6 Pin entries: calculators (8)
 
