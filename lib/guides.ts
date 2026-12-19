@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "mortgage-recast-vs-refinance",
+    title: "Mortgage Recast vs Refinance: Which Saves More?",
+    description:
+      "A $50,000 lump sum on a $400,000 loan at 6.5% lets a recast cut your payment by $338 a month. See when refinancing wins, with break-even months.",
+    published: "2026-12-19",
+    updated: "2026-12-19",
+    readingMinutes: 7,
+    calculator: "refinance",
+  },
+  {
     slug: "how-much-interest-on-a-mortgage",
     title: "How Much Interest Will I Pay on a Mortgage?",
     description:
