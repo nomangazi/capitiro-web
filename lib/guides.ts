@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "how-much-house-on-100k-salary",
+    title: "How Much House Can I Afford on a $100k Salary?",
+    description:
+      "With an assumed 6.5% rate and 20% down, a $100,000 salary supports a $369,706 home; with 10% down, $316,367. See tables by debt level and rate.",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    readingMinutes: 6,
+    calculator: "home-affordability",
+  },
+  {
     slug: "mortgage-recast-vs-refinance",
     title: "Mortgage Recast vs Refinance: Which Saves More?",
     description:
