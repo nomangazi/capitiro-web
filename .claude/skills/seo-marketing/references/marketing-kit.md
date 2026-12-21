@@ -65,7 +65,7 @@ Rules of thumb:
 - Pinning at a steady pace beats bursts. Never post more than 5 new pins in a day.
 - When a new guide ships, post its pin within a week.
 
-### 1.5 Pin entries: guides (28)
+### 1.5 Pin entries: guides (30)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination: `https://www.capitiro.com/guides/<slug>`.
 
@@ -264,6 +264,20 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Destination: https://www.capitiro.com/guides/how-much-interest-on-a-mortgage
 - Title: How Much Interest Will I Pay on a Mortgage? (Real Numbers)
 - Description: On a $300,000 mortgage at an assumed 6.5% over 30 years, you pay about $382,633 in interest, compared with $170,398 over 15 years. See total interest at 5%, 6% and 7%, why $1,625 of the first $1,896 payment is interest, and how an extra $200 a month saves about $103,449 and finishes 83 months sooner.
+
+#### Pay off debt or invest?
+- Board: Debt Payoff and Credit Card Help
+- Image: https://www.capitiro.com/pin/guides/pay-off-debt-or-invest
+- Destination: https://www.capitiro.com/guides/pay-off-debt-or-invest
+- Title: Pay Off Debt or Invest? The Math, With Real Examples
+- Description: Should you pay off debt or invest? On an $8,000 card at an assumed 22% APR, paying $700 a month instead of $200 clears it in 13 months instead of 73 and saves $5,492 in interest. Over 10 years, clearing the card first finishes $6,256 ahead of investing the extra $500 at a hypothetical 6% a year. With a 6% loan the two tie at a 6% return, and a 4% loan favours investing at 6% or more. See the table for 22%, 12%, 6% and 4% debt, what to do before extra payments (employer match, emergency fund) and how to decide. Assumed rates, taxes and fees ignored. Not financial advice.
+
+#### How much house can I afford on a $100k salary
+- Board: Mortgage and Home Buying Tips
+- Image: https://www.capitiro.com/pin/guides/how-much-house-on-100k-salary
+- Destination: https://www.capitiro.com/guides/how-much-house-on-100k-salary
+- Title: How Much House Can I Afford on a $100k Salary? (20% vs 10% Down)
+- Description: On a $100,000 salary, the 28/36 guideline caps housing at $2,333.33 a month. With assumed costs (6.5% rate, 30 years, 1.1% property tax, $1,500 a year insurance), that supports a home of about $369,706 with 20% down, or $316,367 with 10% down and PMI. See how existing debts, rates of 5.5%, 6.5% and 7.5% and property tax change the number, plus a worked example and how to decide. Assumed figures, not quotes.
 
 ### 1.6 Pin entries: calculators (8)
 

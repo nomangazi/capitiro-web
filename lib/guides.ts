@@ -16,6 +16,27 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "how-much-house-on-100k-salary",
+    title: "How Much House Can I Afford on a $100k Salary?",
+    description:
+      "With an assumed 6.5% rate and 20% down, a $100,000 salary supports a $369,706 home; with 10% down, $316,367. See tables by debt level and rate.",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    readingMinutes: 6,
+    calculator: "home-affordability",
+  },
+  {
+    slug: "pay-off-debt-or-invest",
+    title: "Pay Off Debt or Invest? How to Decide, With Real Numbers",
+    seoTitle: "Pay Off Debt or Invest? The Math, With Examples",
+    description:
+      "On an $8,000 card at an assumed 22% APR, adding $500 a month clears it in 13 months and saves $5,492 in interest. See when investing wins instead.",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    readingMinutes: 7,
+    calculator: "credit-card-payoff",
+  },
+  {
     slug: "mortgage-recast-vs-refinance",
     title: "Mortgage Recast vs Refinance: Which Saves More?",
     description:
