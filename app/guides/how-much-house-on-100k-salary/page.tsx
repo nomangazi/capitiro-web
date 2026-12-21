@@ -53,8 +53,8 @@ export default function Page() {
         <li>No HOA fees, unless stated.</li>
       </ul>
       <p>
-        These match the defaults in our{" "}
-        <Link href="/calculators/home-affordability">home affordability calculator</Link>, so you can reproduce every row.
+        These use the same default rate and costs as our{" "}
+        <Link href="/calculators/home-affordability">home affordability calculator</Link>. Enter the down payment and debts from each row to reproduce it.
       </p>
 
       <h2>How much house can I afford with 20% or 10% down?</h2>
