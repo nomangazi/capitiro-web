@@ -26,6 +26,17 @@ export const guides: GuideMeta[] = [
     calculator: "home-affordability",
   },
   {
+    slug: "pay-off-debt-or-invest",
+    title: "Pay Off Debt or Invest? How to Decide, With Real Numbers",
+    seoTitle: "Pay Off Debt or Invest? The Math, With Examples",
+    description:
+      "On an $8,000 card at an assumed 22% APR, adding $500 a month clears it in 13 months and saves $5,492 in interest. See when investing wins instead.",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    readingMinutes: 7,
+    calculator: "credit-card-payoff",
+  },
+  {
     slug: "mortgage-recast-vs-refinance",
     title: "Mortgage Recast vs Refinance: Which Saves More?",
     description:
