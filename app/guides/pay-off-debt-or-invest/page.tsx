@@ -22,8 +22,8 @@ export default function Page() {
       <ul>
         <li>Every dollar you put on a debt saves interest at that debt&apos;s rate, with no market risk. A 22% card is a 22% guaranteed return.</li>
         <li>On an $8,000 card at an assumed 22% APR, paying $700 a month instead of $200 saves <strong>$5,492</strong> in interest and <strong>60 months</strong>.</li>
-        <li>Over 10 years, clearing that card first leaves you about <strong>$6,249</strong> ahead of investing the extra $500, even if investments return a hypothetical 6% a year.</li>
-        <li>With a 6% loan the answer is close: investing at 8% comes out ahead, and paying the loan off wins at 4%. With a 4% loan, investing is ahead at 6% and 8%.</li>
+        <li>Over 10 years, clearing that card first leaves you about <strong>$6,256</strong> ahead of investing the extra $500, even if investments return a hypothetical 6% a year.</li>
+        <li>With a 6% loan, paying it off wins at a 4% return, ties at 6% and loses at 8%. With a 4% loan, it ties at 4% and investing wins at 6% and 8%.</li>
         <li>An employer match and a small emergency fund usually come before extra debt payments. Rates and returns here are assumptions, not forecasts.</li>
       </ul>
 
@@ -81,16 +81,15 @@ export default function Page() {
           </tr>
         </thead>
         <tbody>
-          <tr><td>22% (credit card)</td><td>73</td><td>13</td><td>$5,492</td><td>+$6,057</td><td>+$6,249</td><td>+$6,348</td></tr>
-          <tr><td>12%</td><td>52</td><td>13</td><td>$1,730</td><td>+$962</td><td>+$637</td><td>+$168</td></tr>
-          <tr><td>6%</td><td>45</td><td>12</td><td>$690</td><td>+$185</td><td>-$168</td><td>-$656</td></tr>
-          <tr><td>4%</td><td>44</td><td>12</td><td>$430</td><td>-$72</td><td>-$460</td><td>-$988</td></tr>
+          <tr><td>22% (credit card)</td><td>73</td><td>13</td><td>$5,492</td><td>+$6,057</td><td>+$6,256</td><td>+$6,363</td></tr>
+          <tr><td>12%</td><td>52</td><td>13</td><td>$1,730</td><td>+$1,600</td><td>+$1,414</td><td>+$1,110</td></tr>
+          <tr><td>6%</td><td>45</td><td>12</td><td>$690</td><td>+$322</td><td>Tie</td><td>-$450</td></tr>
+          <tr><td>4%</td><td>44</td><td>12</td><td>$430</td><td>Tie</td><td>-$357</td><td>-$847</td></tr>
         </tbody>
       </table>
       <p>
         A positive number means paying the debt first finishes ahead. A negative number means investing first finishes ahead. The break-even
-        sits close to the debt rate: for the 22% card, investments would need to return about 21.9% a year to catch up, and for the 6%
-        loan about 5.1%. Few people can count on a return like that, which is why high-interest debt is usually the priority.
+        equals the debt rate: the two options tie when investments return the same percentage as the debt costs. Few people can count on a return like that, which is why high-interest debt is usually the priority.
       </p>
 
       <h2>Worked example: an $8,000 card at 22% APR</h2>
@@ -100,15 +99,15 @@ export default function Page() {
       </p>
       <p>
         <strong>Option A, clear the card first.</strong> Pay $700 a month. The card is gone in 13 months and total interest is $1,060.
-        From month 14 you invest the freed $700 each month until the end of year 10.
+        The unused part of month 13&apos;s payment is invested, and from month 14 you invest the freed $700 each month until the end of year 10.
       </p>
       <p>
         <strong>Option B, invest the extra.</strong> Keep paying $200 and invest $500 a month. The card takes 73 months and costs
-        $6,551 in interest. After it is gone, you invest the freed $200 too.
+        $6,551 in interest. In its last month the unused part of the payment is invested, and after that you invest the freed $200 too.
       </p>
       <p>
         Both options use the same $700 a month and both end the 10 years with no card debt, so the invested pot is what is left to
-        compare. Money is invested at the start of each month, and the small final card payment is ignored.
+        compare. Money is invested at the start of each month.
       </p>
       <table>
         <thead>
@@ -120,9 +119,9 @@ export default function Page() {
           </tr>
         </thead>
         <tbody>
-          <tr><td>4% a year</td><td>$90,119</td><td>$84,062</td><td>A ahead by $6,057</td></tr>
-          <tr><td>6% a year</td><td>$99,218</td><td>$92,969</td><td>A ahead by $6,249</td></tr>
-          <tr><td>8% a year</td><td>$109,501</td><td>$103,153</td><td>A ahead by $6,348</td></tr>
+          <tr><td>4% a year</td><td>$90,177</td><td>$84,119</td><td>A ahead by $6,057</td></tr>
+          <tr><td>6% a year</td><td>$99,287</td><td>$93,031</td><td>A ahead by $6,256</td></tr>
+          <tr><td>8% a year</td><td>$109,583</td><td>$103,220</td><td>A ahead by $6,363</td></tr>
         </tbody>
       </table>
       <p>
