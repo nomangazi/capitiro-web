@@ -9,7 +9,7 @@ content is YMYL, so it carries the highest bar. E-E-A-T is a rater concept that 
 
 | Question | Capitiro answer to maintain |
 |---|---|
-| **Who** made it? | "Capitiro Editorial Team" byline → /about, plus editorial standards. Upgrade path: a named, credentialed reviewer (CFP/CPA) on money pages |
+| **Who** made it? | Named byline (`siteConfig.author`: Noman Gazi, software engineer, not a financial adviser) → /about#author, plus an AI-assistance note. Never write "reviewed by" unless that person really reviewed the page. Upgrade path: a named, credentialed reviewer (CFP/CPA) on money pages |
 | **How** was it made? | Formulas shown, numbers computed by tested code (`lib/math.ts`), dates visible, corrections via /contact |
 | **Why** does it exist? | To answer a real money question with a free tool, not to farm clicks. No thin pages written to a word count |
 

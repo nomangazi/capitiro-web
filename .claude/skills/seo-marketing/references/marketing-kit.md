@@ -685,7 +685,7 @@ current status and pricing before signing up.**
 How to use them: answer only requests about mortgages, credit card debt, retirement or saving. Reply fast (journalists
 work to deadlines), lead with a direct answer, give one verifiable number from the guides (for example, "on a $320,000 loan at 6.5%,
 an extra $100 a month saves about $61,700 in interest"), add one sentence on who you are, and link the guide as the source.
-Do not claim credentials you do not have: the site is run by the Capitiro editorial team, not a licensed adviser.
+Do not claim credentials you do not have: the site is run by Noman Gazi, a software engineer, not a licensed adviser.
 Never pay for a placement that is marked as a link rather than as advertising.
 
 ### 3.5 Directories and communities worth submitting to
