@@ -38,6 +38,11 @@ const faqs: FaqItem[] = [
       "On a $30,000 loan over 72 months, the payment is about $483.15 a month at 5% APR, $511.47 at 7% and $540.77 at 9%. Total interest is about $4,786.65, $6,825.85 and $8,935.16. These figures are for the amount financed, after your down payment and trade-in, and include no tax or fees.",
   },
   {
+    question: "How much do I need to borrow if I still owe money on my trade-in?",
+    answer:
+      "Take the new car's price, add what you still owe, then subtract the trade-in value and your down payment. For example, a $21,000 car with a $19,500 trade-in and $14,500 owed needs a $16,000 loan before tax and fees, because you have $5,000 of equity. At 7% APR over 60 months that is about $316.82 a month.",
+  },
+  {
     question: "Should I finance the sales tax and fees or pay them upfront?",
     answer:
       "Paying them upfront means a smaller loan and less interest, but you need more cash at signing. Financing keeps cash in your pocket but you pay interest on the tax and fees. In the example on this page, financing adds about $399 of interest over 60 months.",

@@ -113,7 +113,7 @@ export const guides: GuideMeta[] = [
     description:
       "On an assumed $30,000 car at 7% over 60 months, 20% down cuts the payment by $118.81 and interest by $1,128.43 versus nothing down. How to decide.",
     published: "2026-12-07",
-    updated: "2026-12-07",
+    updated: "2026-12-25",
     readingMinutes: 7,
     calculator: "auto-loan",
   },
@@ -343,7 +343,7 @@ export const guides: GuideMeta[] = [
     description:
       "Is a debt consolidation loan worth it? On $15,000 of 24% card debt, an 11% loan with a 5% fee costs $5,598 vs $10,891 on the cards. Pros, cons and break-even.",
     published: "2026-10-29",
-    updated: "2026-11-24",
+    updated: "2026-12-25",
     readingMinutes: 7,
     calculator: "credit-card-payoff",
   },
@@ -387,7 +387,7 @@ export const guides: GuideMeta[] = [
     description:
       "Can you have an ISA and a SIPP? Yes. Compare tax relief, access and limits, which ISA types fit alongside a SIPP, and £400 a month over 25 years.",
     published: "2026-10-19",
-    updated: "2026-12-13",
+    updated: "2026-12-25",
     readingMinutes: 8,
     calculator: "retirement",
   },
