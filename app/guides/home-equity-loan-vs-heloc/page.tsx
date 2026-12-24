@@ -13,7 +13,7 @@ export default function Page() {
     <GuideLayout slug={SLUG}>
       <p>
         A home equity loan gives you one lump sum with a usually fixed rate and a level payment. A HELOC (home equity line of
-        credit) is a credit line with a usually variable rate that you draw from as needed. In the example below, borrowing $50,000
+        credit) is a credit line with a usually variable rate that you draw from as needed. In the example below, at an assumed 8.5% rate, borrowing $50,000
         costs <strong>$492.37 a month</strong> as a 15-year home equity loan, while a HELOC starts at{" "}
         <strong>$354.17 a month</strong> interest-only but can cost far more over its life.
       </p>
@@ -118,7 +118,7 @@ export default function Page() {
       </table>
       <p>
         A rise can also hit during the draw period. At 10.5%, the interest-only payment on $50,000 is $437.50 instead of $354.17.
-        If the rate stayed at 10.5% for all 30 years, total interest would be $122,306. Many HELOCs have a rate cap, so ask what
+        If the rate stayed at 10.5% for all 30 years, total interest would be $122,306. HELOC agreements usually state a maximum rate (a lifetime cap), so ask what
         the highest possible rate is and work out the payment at that level. Our guide to{" "}
         <Link href="/guides/fixed-vs-variable-rate-mortgage">fixed vs variable rates</Link> explains the trade-off in more detail.
       </p>
@@ -171,7 +171,7 @@ export default function Page() {
       <h2>Is the interest tax deductible?</h2>
       <p>
         In the US, interest on these loans may be deductible only when the funds are used to buy, build or substantially improve
-        the home that secures the loan. Conditions and limits apply, so check{" "}
+        the home that secures the loan. You generally need to itemize deductions, and other limits apply, so check{" "}
         <a href="https://www.irs.gov/publications/p936" target="_blank" rel="noopener noreferrer">IRS Publication 936</a> or ask a
         tax professional.
       </p>
