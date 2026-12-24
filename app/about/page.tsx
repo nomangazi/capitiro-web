@@ -54,11 +54,22 @@ export default function AboutPage() {
         ))}
       </ul>
 
+      <h2 id="author">Who makes {siteConfig.name}</h2>
+      <p>
+        {siteConfig.name} is made by <strong>{siteConfig.author.name}</strong>, a software engineer. He is not a financial adviser, so
+        treat everything here as general education, not personal advice.
+      </p>
+
+      <h2>How our guides are made</h2>
+      <p>
+        Our guides and calculator explanations are drafted with AI assistance. The figures in them are calculated with the same tested
+        code that runs our calculators.
+      </p>
+
       <h2>Editorial standards</h2>
       <p>
-        Our guides and calculator explanations are written and reviewed by the {siteConfig.name} editorial team. We aim to use
-        neutral, plain-English language, cite widely accepted rules of thumb only as guidelines, and show the date each page was last
-        reviewed. If you spot an error, please <Link href="/contact">contact us</Link> — we correct mistakes promptly.
+        We aim to use neutral, plain-English language, cite widely accepted rules of thumb only as guidelines, and show the date each
+        guide and calculator was last updated. If you spot an error, please <Link href="/contact">contact us</Link> — we correct mistakes promptly.
       </p>
 
       <h2>How we&apos;re funded</h2>

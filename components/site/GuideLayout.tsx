@@ -7,6 +7,7 @@ import { getGuide, guidePath } from "@/lib/guides";
 import { formatDate } from "@/lib/dates";
 import { pinImagePath, pinterestSaveUrl } from "@/lib/pin";
 import { articleJsonLd } from "@/lib/seo";
+import { siteConfig } from "@/lib/site";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { JsonLd } from "./JsonLd";
 
@@ -48,7 +49,11 @@ export function GuideLayout({ slug, children }: { slug: string; children: ReactN
         <p className="text-lg text-muted-foreground">{guide.description}</p>
         <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
           <span>
-            By <Link href="/about" className="font-medium text-foreground hover:underline">Capitiro Editorial Team</Link>
+            By{" "}
+            <Link href={siteConfig.author.path} rel="author" className="font-medium text-foreground hover:underline">
+              {siteConfig.author.name}
+            </Link>
+            , {siteConfig.author.role}
           </span>
           <span aria-hidden>·</span>
           <span>
@@ -62,6 +67,12 @@ export function GuideLayout({ slug, children }: { slug: string; children: ReactN
           <span className="inline-flex items-center gap-1">
             <Clock className="size-3.5" aria-hidden /> {guide.readingMinutes} min read
           </span>
+        </p>
+        <p className="text-sm text-muted-foreground">
+          Drafted with AI assistance. Figures are calculated with our tested calculator code. The author is not a financial adviser.{" "}
+          <Link href={siteConfig.author.path} className="underline hover:text-foreground">
+            How we make our guides
+          </Link>
         </p>
       </header>
       <article className="prose-content">{children}</article>

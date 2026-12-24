@@ -114,7 +114,7 @@ export function articleJsonLd({ title, description, path, published, updated }: 
     url: absoluteUrl(path),
     datePublished: published,
     dateModified: updated ?? published,
-    author: { "@type": "Organization", name: `${siteConfig.name} Editorial Team`, url: absoluteUrl("/about") },
+    author: { "@type": "Person", name: siteConfig.author.name, jobTitle: "Software engineer", url: absoluteUrl(siteConfig.author.path) },
     publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
   };
 }

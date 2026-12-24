@@ -15,6 +15,12 @@ export const siteConfig = {
   url: resolveSiteUrl(),
   locale: "en_US",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "contact@capitiro.com",
+  /** Real person behind the site: guide byline, About page and Article JSON-LD. Never add credentials he does not hold. */
+  author: {
+    name: "Noman Gazi",
+    role: "software engineer and creator of Capitiro",
+    path: "/about#author",
+  },
   /** Date the legal pages were last reviewed. Update whenever their content changes. */
   legalUpdated: "2026-11-26",
   /** Official brand profiles, emitted as Organization `sameAs` and linked from the footer. */
