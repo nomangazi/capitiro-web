@@ -84,7 +84,7 @@ export const calculators: CalculatorMeta[] = [
     icon: Car,
     keywords: ["auto loan calculator", "car loan calculator", "car payment calculator with trade in", "car payment calculator", "negative equity car loan calculator"],
     published: "2026-10-16",
-    updated: "2026-12-03",
+    updated: "2026-12-25",
   },
   {
     slug: "credit-card-payoff",

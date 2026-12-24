@@ -96,6 +96,61 @@ export default function Page() {
         </li>
       </ul>
 
+      <h2>What can you hold in an ISA or a SIPP?</h2>
+      <p>
+        Both can usually hold UK and overseas shares, funds, investment trusts, exchange-traded funds (ETFs) and bonds. The
+        Stocks &amp; Shares ISA has a set list of{" "}
+        <a href="https://www.gov.uk/guidance/stocks-and-shares-investments-for-isa-managers" target="_blank" rel="noopener noreferrer">qualifying investments on GOV.UK</a>.
+        A SIPP is more flexible: pension tax rules{" "}
+        <a href="https://www.gov.uk/hmrc-internal-manuals/pensions-tax-manual/ptm024400" target="_blank" rel="noopener noreferrer">do not restrict the type of asset</a>,
+        but some assets trigger tax charges, and your provider decides what it offers.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Investment</th>
+            <th>Stocks &amp; Shares ISA</th>
+            <th>SIPP</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>US and other overseas shares</td>
+            <td>Yes, if officially listed on a recognised stock exchange</td>
+            <td>Usually, if your provider offers them</td>
+          </tr>
+          <tr>
+            <td>Investment trusts</td>
+            <td>Yes, if the trust meets the ISA conditions</td>
+            <td>Usually</td>
+          </tr>
+          <tr>
+            <td>ETFs, including option-income ETFs</td>
+            <td>Only if the fund is a type the ISA rules accept, such as a UK or recognised overseas UCITS fund. The income strategy is not the test.</td>
+            <td>Depends on the provider</td>
+          </tr>
+          <tr>
+            <td>Exchange-traded commodities (such as copper)</td>
+            <td>Check each product. The GOV.UK list does not name them.</td>
+            <td>Depends on the provider</td>
+          </tr>
+          <tr>
+            <td>Private market funds</td>
+            <td>FCA-authorised long-term asset funds (LTAFs) qualify. Unlisted shares generally do not.</td>
+            <td>Depends on the provider</td>
+          </tr>
+          <tr>
+            <td>Residential property held directly</td>
+            <td>No</td>
+            <td>Can trigger tax charges, so many providers do not allow it</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Being allowed is not the same as being available. Before you buy, check that your platform offers the investment inside
+        your ISA or SIPP, or ask the provider.
+      </p>
+
       <h2>How much can you put into each one?</h2>
       <p>
         The ISA allowance is <strong>£20,000 per tax year</strong>, shared across all your ISAs, and unused allowance does not roll
@@ -267,6 +322,17 @@ export default function Page() {
         Not directly. Money can only leave a SIPP from the minimum pension age, which is 55 now and rises to 57 on 6 April 2028. Usually
         up to 25% comes out tax-free and the rest is taxed as income. You can then pay what you take out into an ISA, within the £20,000
         yearly allowance.
+      </p>
+      <h3>Do you pay tax on interest in a SIPP?</h3>
+      <p>
+        No, not while the money stays in the pension. Interest and other investment income inside a registered pension such as a SIPP
+        is exempt from income tax. You may pay income tax later, when you take out more than your tax-free amount.
+      </p>
+      <h3>Can I hold US stocks in an ISA or SIPP?</h3>
+      <p>
+        Usually, yes. An ISA can hold shares in a company based anywhere in the world if they are officially listed on a recognised
+        stock exchange. A SIPP can hold them too if your provider offers US dealing. Check the dealing and currency conversion fees
+        first.
       </p>
       <h3>Which should I fill first, an ISA or a SIPP?</h3>
       <p>

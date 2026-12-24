@@ -24,6 +24,17 @@ const EQUITY = [
   { down: "30% ($9,000)", balance: "$17,364.94", position: "Car is worth $3,635.06 more than the loan" },
 ];
 
+/**
+ * Smallest down payment that leaves the $30,000 car worth at least the loan balance after 12 payments at 7% APR.
+ * Balance scales with the amount financed: down = 30000 - value / (balance after 12 payments on $30,000 / 30000). Rounded up to the dollar.
+ */
+const MIN_DOWN = [
+  { term: "48 months", at70: "$2,922 (9.7%)", at80: "$0" },
+  { term: "60 months", at70: "$4,605 (15.3%)", at80: "$977 (3.3%)" },
+  { term: "72 months", at70: "$5,611 (18.7%)", at80: "$2,126 (7.1%)" },
+  { term: "84 months", at70: "$6,278 (20.9%)", at80: "$2,890 (9.6%)" },
+];
+
 export default function Page() {
   return (
     <GuideLayout slug={SLUG}>
@@ -42,6 +53,8 @@ export default function Page() {
         <li>Every extra $3,000 down on the example car lowers the payment by about $59.40 a month and saves about $564 of interest over 60 months.</li>
         <li>With nothing down, the example loan balance after 12 months is $24,807.06. If the car were then worth $21,000, you would owe $3,807.06 more than it is worth.</li>
         <li>With 20% down, the same car would be worth $1,154.35 more than the loan balance at that point.</li>
+        <li>There is no universal minimum. On the example car, about 15% down is enough to avoid being underwater after a year on a 60-month loan, if the car keeps 70% of its price.</li>
+        <li>US buyers who financed put down an average of $5,554 on new cars and $3,865 on used cars in Q3 2026, according to Edmunds.</li>
         <li>The 20% figure is a guideline many lenders and advisers mention, not a requirement. Your cash reserves matter more than the percentage.</li>
         <li>Do not drain your emergency fund to make a bigger down payment. A smaller down payment with savings intact is often safer.</li>
       </ul>
@@ -62,6 +75,47 @@ export default function Page() {
         the loan smaller than the car&apos;s value as it loses value. Some lenders ask for a minimum deposit, and some deals
         advertise no deposit at all, so the right amount for you depends on the offer, your credit and your savings. Use 20% as
         a starting point to test, not a target you have failed if you cannot reach it.
+      </p>
+
+      <h2>What is the minimum down payment on a car?</h2>
+      <p>
+        There is no single legal or industry minimum. Each lender sets its own, and it can depend on your credit, the car and the
+        loan. Some deals need nothing down. A more useful question is how much you need to avoid being underwater, which means
+        owing more than the car is worth. The table shows the smallest down payment that keeps the $30,000 example car worth at
+        least as much as the loan after 12 payments at 7%.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Loan term</th>
+            <th>If the car is worth $21,000 (70%)</th>
+            <th>If the car is worth $24,000 (80%)</th>
+          </tr>
+        </thead>
+        <tbody>
+          {MIN_DOWN.map((r) => (
+            <tr key={r.term}>
+              <td>{r.term}</td>
+              <td>{r.at70}</td>
+              <td>{r.at80}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p>
+        The longer the loan, the more you need up front, because the balance falls more slowly. These are results for assumed car
+        values at one point in time, not a guarantee. A car that loses value faster needs a bigger down payment, and you could
+        still be underwater earlier in the first year.
+      </p>
+
+      <h2>What is the average down payment on a car?</h2>
+      <p>
+        In the US, buyers who financed put down an average of <strong>$5,554 on a new car</strong> and{" "}
+        <strong>$3,865 on a used car</strong> in the third quarter of 2026, according to{" "}
+        <a href="https://finance.yahoo.com/real-estate/articles/car-financing-records-pile-q3-175300865.html" target="_blank" rel="noopener noreferrer">Edmunds data published in October 2026</a>.
+        The average amounts financed were $44,664 and $30,703, so the down payment was about 11% of the down payment and loan
+        combined in both cases. That is not the same measure as 20% of the price, because it does not separate out trade-in
+        value, tax or fees. An average shows what other people did, not what suits your budget.
       </p>
 
       <h2>What does 0%, 10%, 20% or 30% down look like on the same car?</h2>

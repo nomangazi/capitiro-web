@@ -158,6 +158,20 @@ export default function Page() {
         <li><strong>Rate of 22% instead of 11% (5 years, same fee):</strong> $436.09 a month and $11,165.29 in interest and fees, which is $274.12 <em>more</em> than clearing the cards over 5 years.</li>
       </ul>
 
+      <h2>Do promotional interest rates apply to consolidation loans?</h2>
+      <p>
+        Sometimes. Many consolidation loans have one fixed rate for the whole term, but the US Consumer Financial Protection Bureau
+        warns that some low rates are{" "}
+        <a href="https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/" target="_blank" rel="noopener noreferrer">teaser rates that last only for a certain time</a>,
+        after which the lender may raise the rate. The 0% offers you see advertised are usually balance transfer cards, not loans.
+      </p>
+      <p>
+        A low starting rate can still cost more. Take the same $15,789.47 loan, but at 7% for the first 12 months and 14% for
+        the other 48. The payment starts at $312.65, then rises to $356.78. Interest and the fee come to $5,877.44, which is $279.35
+        more than the fixed 11% loan. Before you sign, ask whether the rate is fixed for the full term, when it can change and
+        how high it can go.
+      </p>
+
       <h2>What about a balance transfer instead?</h2>
       <p>
         Suppose a card offers 0% for 18 months with a 3% transfer fee. The fee is $450 and the balance becomes $15,450. After 18
@@ -217,6 +231,11 @@ export default function Page() {
         3% fee offer against $5,598.09 for the loan here. The loan has a fixed end date and no revert rate. Compare both on total
         cost, using <Link href="/guides/balance-transfer-math">balance transfer math</Link> and{" "}
         <Link href="/guides/personal-loan-vs-credit-card">personal loan vs credit card</Link>.
+      </p>
+      <h3>Are debt consolidation loan rates fixed or variable?</h3>
+      <p>
+        Usually fixed, so the payment stays the same until the loan ends. Some loans have a variable rate or a low introductory rate
+        that rises later. The loan agreement shows which type you have.
       </p>
       <h3>Does a debt consolidation loan hurt your credit score?</h3>
       <p>
