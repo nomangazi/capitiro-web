@@ -16,6 +16,17 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "home-equity-loan-vs-heloc",
+    title: "Home Equity Loan vs HELOC: Which Should You Choose?",
+    seoTitle: "Home Equity Loan vs HELOC: Payment Examples",
+    description:
+      "Borrow $50,000 at an assumed 8.5%: a 15-year home equity loan is $492 a month, a HELOC starts at $354 interest-only. See totals and rate risk.",
+    published: "2026-12-24",
+    updated: "2026-12-24",
+    readingMinutes: 7,
+    calculator: "loan-amortization",
+  },
+  {
     slug: "how-much-house-on-100k-salary",
     title: "How Much House Can I Afford on a $100k Salary?",
     description:

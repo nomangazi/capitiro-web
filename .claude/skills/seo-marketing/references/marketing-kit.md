@@ -65,7 +65,7 @@ Rules of thumb:
 - Pinning at a steady pace beats bursts. Never post more than 5 new pins in a day.
 - When a new guide ships, post its pin within a week.
 
-### 1.5 Pin entries: guides (30)
+### 1.5 Pin entries: guides (31)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination: `https://www.capitiro.com/guides/<slug>`.
 
@@ -278,6 +278,13 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Destination: https://www.capitiro.com/guides/how-much-house-on-100k-salary
 - Title: How Much House Can I Afford on a $100k Salary? (20% vs 10% Down)
 - Description: On a $100,000 salary, the 28/36 guideline caps housing at $2,333.33 a month. With assumed costs (6.5% rate, 30 years, 1.1% property tax, $1,500 a year insurance), that supports a home of about $369,706 with 20% down, or $316,367 with 10% down and PMI. See how existing debts, rates of 5.5%, 6.5% and 7.5% and property tax change the number, plus a worked example and how to decide. Assumed figures, not quotes.
+
+#### Home equity loan vs HELOC
+- Board: Mortgage and Home Buying Tips
+- Image: https://www.capitiro.com/pin/guides/home-equity-loan-vs-heloc
+- Destination: https://www.capitiro.com/guides/home-equity-loan-vs-heloc
+- Title: Home Equity Loan vs HELOC: Payments Compared on $50,000
+- Description: Home equity loan vs HELOC on $50,000 at an assumed 8.5%. A 15-year home equity loan costs $492.37 a month. A HELOC starts at $354.17 interest-only, then $433.91 over a 20-year repayment period, or $499.19 if the rate is 2 points higher. See total interest, a same-length comparison, rate risk and how to decide. Assumed rates, not quotes. Not financial advice.
 
 ### 1.6 Pin entries: calculators (8)
 
