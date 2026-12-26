@@ -65,7 +65,7 @@ Rules of thumb:
 - Pinning at a steady pace beats bursts. Never post more than 5 new pins in a day.
 - When a new guide ships, post its pin within a week.
 
-### 1.5 Pin entries: guides (31)
+### 1.5 Pin entries: guides (32)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination: `https://www.capitiro.com/guides/<slug>`.
 
@@ -285,6 +285,13 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Destination: https://www.capitiro.com/guides/home-equity-loan-vs-heloc
 - Title: Home Equity Loan vs HELOC: Payments Compared on $50,000
 - Description: Home equity loan vs HELOC on $50,000 at an assumed 8.5%. A 15-year home equity loan costs $492.37 a month. A HELOC starts at $354.17 interest-only, then $433.91 over a 20-year repayment period, or $499.19 if the rate is 2 points higher. See total interest, a same-length comparison, rate risk and how to decide. Assumed rates, not quotes. Not financial advice.
+
+#### Interest on a $30,000 car loan
+- Board: Debt Payoff and Credit Card Help
+- Image: https://www.capitiro.com/pin/guides/interest-on-30000-car-loan
+- Destination: https://www.capitiro.com/guides/interest-on-30000-car-loan
+- Title: How Much Interest on a $30,000 Car Loan? Rates and Terms
+- Description: A $30,000 car loan at an assumed 7% APR over 60 months costs $5,642 in interest, at $594 a month. Over 60 months, 9% APR adds $1,723 more. See totals for 4% to 15% APR and 36 to 84 months, and how to pay less. Assumed rates, not quotes. Not financial advice.
 
 ### 1.6 Pin entries: calculators (8)
 
