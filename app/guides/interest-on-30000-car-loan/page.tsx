@@ -35,7 +35,7 @@ export default function Page() {
       <ul>
         <li>At an assumed 7% APR over 60 months, $30,000 costs $5,642 in interest, for $35,642 repaid in total.</li>
         <li>Over 60 months, moving from 7% to 9% APR adds $1,723 of interest, or about $29 a month.</li>
-        <li>At 7%, stretching from 36 to 84 months adds $4,686 of interest.</li>
+        <li>At 7%, stretching from 36 to 84 months adds $4,687 of interest.</li>
         <li>Borrowing less and paying extra both cut the total. Check for early repayment charges first.</li>
         <li>All rates here are examples chosen for illustration, not current offers or averages.</li>
       </ul>
@@ -135,7 +135,7 @@ export default function Page() {
       <ul>
         <li><strong>36 to 60 months:</strong> the payment falls by $332 and interest rises by $2,295.</li>
         <li><strong>60 to 72 months:</strong> the payment falls by $83 and interest rises by $1,184.</li>
-        <li><strong>72 to 84 months:</strong> the payment falls by $59 and interest rises by $1,208.</li>
+        <li><strong>72 to 84 months:</strong> the payment falls by $58 and interest rises by $1,208.</li>
       </ul>
       <p>
         Each extra year buys a smaller drop in the payment. Long loans also pay down slowly, which raises the chance of owing more
@@ -180,8 +180,8 @@ export default function Page() {
 
       <h2>Does this work the same in the UK and EU?</h2>
       <p>
-        The arithmetic does, but the products can differ. In the UK and EU, car finance is often advertised with a representative
-        APR. That is an example rate, and the one you are offered may be higher. In the UK, hire purchase (HP) and personal
+        The arithmetic does, but the products can differ. In the UK, car finance is often advertised with a representative
+        APR, and EU adverts show a similar representative example. Either way, the advertised figure is an illustration, and the rate you are offered may be higher. In the UK, hire purchase (HP) and personal
         contract purchase (PCP) are common forms of car finance. PCP leaves a large optional final payment until the end, so its
         monthly payments and interest will not match the tables above. Compare the total amount payable, including that final
         payment and any fees.
