@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "interest-on-30000-car-loan",
+    title: "How Much Interest on a $30,000 Car Loan?",
+    description:
+      "A $30,000 car loan at an assumed 7% APR over 60 months costs $5,642 in interest at $594 a month. See totals for 4% to 15% APR and 36 to 84 months.",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    readingMinutes: 6,
+    calculator: "auto-loan",
+  },
+  {
     slug: "home-equity-loan-vs-heloc",
     title: "Home Equity Loan vs HELOC: Which Should You Choose?",
     seoTitle: "Home Equity Loan vs HELOC: Payment Examples",

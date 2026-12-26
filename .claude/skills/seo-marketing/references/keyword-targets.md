@@ -10,7 +10,7 @@ or Ahrefs before prioritising).
 | ✅ /calculators/mortgage | mortgage calculator | with PMI and HOA · with taxes and insurance · 15 vs 30 |
 | ✅ /calculators/home-affordability | home affordability calculator | how much house can I afford calculator · 28/36 rule calculator · 31/43 FHA-style ratios |
 | ✅ /calculators/loan-amortization | loan amortization calculator | extra payment calculator · amortization schedule printable |
-| ✅ /calculators/auto-loan | auto loan calculator | car loan calculator · car payment calculator with trade in · negative equity |
+| ✅ /calculators/auto-loan | auto loan calculator | car loan calculator · car payment calculator with trade in · negative equity · interest on a $30,000 car loan |
 | ✅ /calculators/refinance | mortgage refinance calculator | refinance break-even calculator · should I refinance · cash-out refinance calculator |
 | ✅ /calculators/credit-card-payoff | credit card payoff calculator | how long to pay off $5,000 credit card · pay off in 12 months |
 | ✅ /calculators/compound-interest | compound interest calculator | with monthly contributions · daily compounding |
