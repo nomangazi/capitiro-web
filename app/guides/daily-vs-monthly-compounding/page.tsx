@@ -61,8 +61,8 @@ export default function Page() {
       </p>
       <p>
         Check the wording in your account terms. &quot;Interest calculated daily and paid monthly&quot; is not the same as daily
-        compounding. The bank works out interest on each day&apos;s balance, but it only joins the balance once a month, so it
-        compounds monthly. If you are new to the idea of interest on interest, start with{" "}
+        compounding. The bank works out interest on each day&apos;s balance, but it is only paid once a month. If it is paid into
+        the same account, it compounds monthly; if it is paid elsewhere, it does not compound in that account. If you are new to the idea of interest on interest, start with{" "}
         <Link href="/guides/simple-vs-compound-interest">simple vs compound interest</Link>.
       </p>
 
@@ -143,7 +143,7 @@ export default function Page() {
         this sum yourself if both providers quote APY or AER.
       </p>
 
-      <h2>What is the difference in a worked example with monthly deposits?</h2>
+      <h2>How much difference does it make with monthly deposits?</h2>
       <p>
         Suppose you start with <strong>$10,000, add $300 at the end of every month</strong> and earn an assumed 5% for 10 years.
         You put in $46,000 in total.
@@ -195,7 +195,7 @@ export default function Page() {
 
       <h2>How do APY and AER handle frequency in the US, UK and EU?</h2>
       <ul>
-        <li><strong>United States:</strong> banks must disclose an annual percentage yield (APY) on deposit accounts under the Truth in Savings rules, known as <a href="https://www.consumerfinance.gov/rules-policy/regulations/1030/" target="_blank" rel="noopener noreferrer">Regulation DD</a>.</li>
+        <li><strong>United States:</strong> banks must disclose an annual percentage yield (APY) on consumer deposit accounts under the Truth in Savings rules. For banks, these are set out in <a href="https://www.consumerfinance.gov/rules-policy/regulations/1030/" target="_blank" rel="noopener noreferrer">Regulation DD</a>.</li>
         <li><strong>United Kingdom:</strong> savings accounts are advertised with an AER, the annual equivalent rate, often next to a gross rate.</li>
         <li><strong>EU:</strong> how savings rates are presented varies by country and bank, so check whether a figure is a nominal or an effective annual rate.</li>
       </ul>
