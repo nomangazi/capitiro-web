@@ -65,7 +65,7 @@ Rules of thumb:
 - Pinning at a steady pace beats bursts. Never post more than 5 new pins in a day.
 - When a new guide ships, post its pin within a week.
 
-### 1.5 Pin entries: guides (32)
+### 1.5 Pin entries: guides (34)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination: `https://www.capitiro.com/guides/<slug>`.
 
@@ -292,6 +292,20 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Destination: https://www.capitiro.com/guides/interest-on-30000-car-loan
 - Title: How Much Interest on a $30,000 Car Loan? Rates and Terms
 - Description: A $30,000 car loan at an assumed 7% APR over 60 months costs $5,642 in interest, at $594 a month. Over 60 months, 9% APR adds $1,723 more. See totals for 4% to 15% APR and 36 to 84 months, and how to pay less. Assumed rates, not quotes. Not financial advice.
+
+#### Daily vs monthly compounding
+- Board: Investing and Compound Interest for Beginners
+- Image: https://www.capitiro.com/pin/guides/daily-vs-monthly-compounding
+- Destination: https://www.capitiro.com/guides/daily-vs-monthly-compounding
+- Title: Daily vs Monthly Compounding: Does It Really Matter?
+- Description: At an assumed 5%, $10,000 grows to $16,486.65 in 10 years with daily compounding and $16,470.09 with monthly compounding, a difference of $16.56 over a whole decade. A rate of 5.5% compounded just once a year beats both, at $17,081.44. See annual, quarterly, monthly and daily side by side, what it means for credit cards and how to compare accounts. Assumed rates, not quotes.
+
+#### How much do I need to retire at 55
+- Board: Retirement Planning Basics
+- Image: https://www.capitiro.com/pin/guides/how-much-to-retire-at-55
+- Destination: https://www.capitiro.com/guides/how-much-to-retire-at-55
+- Title: How Much Do I Need to Retire at 55? Targets and Monthly Savings
+- Description: Taking $40,000 a year from savings at 55 needs about $1,000,000 at a 4% withdrawal rate or $1,142,857 at 3.5%, before tax. Starting from zero, reaching $1,000,000 by 55 takes $1,443 a month from age 30 or $6,102 from age 45 at an assumed 6% return. See the bridge years before pensions and Social Security, US and UK access rules and how to decide. Estimates only, not financial advice.
 
 ### 1.6 Pin entries: calculators (8)
 
