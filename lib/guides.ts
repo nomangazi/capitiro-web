@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "daily-vs-monthly-compounding",
+    title: "Daily vs Monthly Compounding: Does It Matter?",
+    description:
+      "At an assumed 5%, $10,000 grows to $16,486.65 in 10 years with daily compounding and $16,470.09 monthly. See why the rate matters far more.",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    readingMinutes: 7,
+    calculator: "compound-interest",
+  },
+  {
     slug: "interest-on-30000-car-loan",
     title: "How Much Interest on a $30,000 Car Loan?",
     description:
