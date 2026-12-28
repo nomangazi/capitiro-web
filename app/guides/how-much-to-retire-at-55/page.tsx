@@ -22,7 +22,7 @@ export default function Page() {
       <ul>
         <li>Start from yearly spending: divide it by 0.04 (× 25) or by 0.035 (about × 28.6).</li>
         <li>Retiring at 55 and planning to 95 means funding 40 years, longer than the 30 years usually linked to the 4% rule.</li>
-        <li>Starting at 30, reaching $1,000,000 by 55 takes $1,443 a month at an assumed 6% return. Starting at 45, it takes $6,102.</li>
+        <li>Starting from zero at 30, reaching $1,000,000 by 55 takes $1,443 a month at an assumed 6% return. Starting from zero at 45, it takes $6,102.</li>
         <li>If you want $1,000,000 of today&apos;s buying power, inflation raises the target and the monthly amount.</li>
         <li>Plan separately for the bridge years before you can use pensions or Social Security.</li>
       </ul>
@@ -99,7 +99,7 @@ export default function Page() {
             <th>Start age</th>
             <th>Target in future money</th>
             <th>Monthly saving</th>
-            <th>Total you pay in</th>
+            <th>Total you pay in (unrounded deposits)</th>
           </tr>
         </thead>
         <tbody>
@@ -155,8 +155,8 @@ export default function Page() {
       <p>
         The normal minimum pension age for private and workplace pensions rises from 55 to 57 on 6 April 2028. After that, you
         generally cannot draw them at 55 unless you have a protected pension age or qualify on grounds such as ill health. For
-        example, on £40,000 of spending a year, ages 55 and 56 alone would need £80,000 from other savings, such as a cash or
-        stocks and shares ISA. The State Pension starts later still. Check{" "}
+        example, if you turn 55 after 6 April 2028 and have no protected pension age, spending £40,000 a year at ages 55 and 56
+        would take £80,000 from other savings, such as a cash or stocks and shares ISA (ignoring inflation and growth). The State Pension starts later still. Check{" "}
         <a href="https://www.gov.uk/personal-pensions-your-rights" target="_blank" rel="noopener noreferrer">
           GOV.UK on personal pensions
         </a>{" "}
