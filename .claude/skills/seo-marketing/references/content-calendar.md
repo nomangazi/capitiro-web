@@ -35,6 +35,10 @@ a "how to decide" section and links to 1–2 calculators. After publishing, make
 | ✅ 25 | Pay off debt or invest? | How much house can I afford on a $100k salary? | credit-card-payoff, compound-interest, home-affordability |
 | ✅ 26 | Home equity loan vs HELOC | How much interest on a $30,000 car loan? | loan-amortization, auto-loan |
 | ✅ 27 | Daily vs monthly compounding: does it matter? | How much do I need to retire at 55? | compound-interest, retirement |
+| 28 | How is credit card interest calculated? | Should you refinance your car loan? | credit-card-payoff, auto-loan |
+| 29 | How much is a $400,000 mortgage per month? | How much will $10,000 grow in 10 or 20 years? | mortgage, compound-interest |
+| 30 | What percentage of your income should you save? | Step-up SIP: raising contributions each year | savings-goal, sip-return |
+| 31 | What will $100 be worth in 20 years? | 20-year vs 30-year mortgage | inflation, mortgage, loan-amortization |
 
 Added from Search Console demand (not a calendar week): "Mortgage Payment With Taxes, Insurance and PMI (PITI) Explained" (`/guides/mortgage-payment-with-taxes-insurance-pmi`, 2026-11-24), targeting "mortgage calculator with pmi and taxes", "mortgage calculator with tax and pmi" and "pmi payment".
 

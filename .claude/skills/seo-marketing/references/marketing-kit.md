@@ -65,7 +65,7 @@ Rules of thumb:
 - Pinning at a steady pace beats bursts. Never post more than 5 new pins in a day.
 - When a new guide ships, post its pin within a week.
 
-### 1.5 Pin entries: guides (34)
+### 1.5 Pin entries: guides (35)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination: `https://www.capitiro.com/guides/<slug>`.
 
@@ -306,6 +306,13 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Destination: https://www.capitiro.com/guides/how-much-to-retire-at-55
 - Title: How Much Do I Need to Retire at 55? Targets and Monthly Savings
 - Description: Taking $40,000 a year from savings at 55 needs about $1,000,000 at a 4% withdrawal rate or $1,142,857 at 3.5%, before tax. Starting from zero, reaching $1,000,000 by 55 takes $1,443 a month from age 30 or $6,102 from age 45 at an assumed 6% return. See the bridge years before pensions and Social Security, US and UK access rules and how to decide. Estimates only, not financial advice.
+
+#### How is credit card interest calculated?
+- Board: Debt Payoff and Credit Card Help
+- Image: https://www.capitiro.com/pin/guides/how-credit-card-interest-is-calculated
+- Destination: https://www.capitiro.com/guides/how-credit-card-interest-is-calculated
+- Title: How Is Credit Card Interest Calculated? Daily Rate and Examples
+- Description: How is credit card interest calculated? Many issuers use a daily rate (APR divided by 365) on your average daily balance. At an assumed 24% APR, $5,000 costs about $100 of interest a month. Paying $150 a month takes 56 months and $3,322 in interest; $250 takes 26 months and $1,449. See how grace periods work and how to pay less.
 
 ### 1.6 Pin entries: calculators (8)
 

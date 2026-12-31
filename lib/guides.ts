@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "how-credit-card-interest-is-calculated",
+    title: "How Is Credit Card Interest Calculated?",
+    description:
+      "At an assumed 24% APR, a $5,000 card balance costs about $100 of interest a month. See the daily rate, average daily balance and how to pay less.",
+    published: "2026-12-31",
+    updated: "2026-12-31",
+    readingMinutes: 7,
+    calculator: "credit-card-payoff",
+  },
+  {
     slug: "daily-vs-monthly-compounding",
     title: "Daily vs Monthly Compounding: Does It Matter?",
     description:
