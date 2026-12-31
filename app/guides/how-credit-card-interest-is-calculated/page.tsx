@@ -28,7 +28,7 @@ export default function Page() {
   return (
     <GuideLayout slug={SLUG}>
       <p>
-        Most card issuers turn your APR into a daily rate, apply it to your balance for each day of the billing cycle and add the
+        Many card issuers turn your APR into a daily rate, apply it to your balance for each day of the billing cycle and add the
         result to your statement. <strong>At an assumed 24% APR, a $5,000 balance costs about $100 in interest a month</strong>, or
         roughly $3.29 a day. If your card has a grace period and you pay the statement balance in full and on time, you can often
         pay no interest on purchases at all.
@@ -180,8 +180,9 @@ export default function Page() {
         <li><strong>$400 a month:</strong> still 15 months, with $822 instead of $812.</li>
       </ul>
       <p>
-        That is an approximation too, but it shows the scale: the method moves the total a little, while the payment moves it a
-        lot.
+        That is an approximation too, but it shows the scale: for these payments, the method moves the total a little, while the
+        payment moves it a lot. The exception is a payment barely above the interest: in the same test, $101 a month takes 412
+        months instead of 234.
       </p>
 
       <h2>Does a grace period mean no interest?</h2>
