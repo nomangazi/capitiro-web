@@ -16,6 +16,16 @@ export interface GuideMeta {
 /** Registry of long-form guides. Each guide lives at app/guides/<slug>/page.tsx. Newest first. */
 export const guides: GuideMeta[] = [
   {
+    slug: "should-you-refinance-car-loan",
+    title: "Should You Refinance Your Car Loan?",
+    description:
+      "On $25,000 with 48 months left, cutting an assumed 9% APR to 6% saves $1,680 in interest. See break-even time and when a longer term costs more.",
+    published: "2027-01-02",
+    updated: "2027-01-02",
+    readingMinutes: 6,
+    calculator: "auto-loan",
+  },
+  {
     slug: "how-credit-card-interest-is-calculated",
     title: "How Is Credit Card Interest Calculated?",
     description:
