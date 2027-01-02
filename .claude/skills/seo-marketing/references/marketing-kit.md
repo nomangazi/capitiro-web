@@ -314,6 +314,13 @@ Pin image URL pattern: `https://www.capitiro.com/pin/guides/<slug>`. Destination
 - Title: How Is Credit Card Interest Calculated? Daily Rate and Examples
 - Description: How is credit card interest calculated? Many issuers use a daily rate (APR divided by 365) on your average daily balance. At an assumed 24% APR, $5,000 costs about $100 of interest a month. Paying $150 a month takes 56 months and $3,322 in interest; $250 takes 26 months and $1,449. See how grace periods work and how to pay less.
 
+#### Should you refinance your car loan?
+- Board: Debt Payoff and Credit Card Help
+- Image: https://www.capitiro.com/pin/guides/should-you-refinance-car-loan
+- Destination: https://www.capitiro.com/guides/should-you-refinance-car-loan
+- Title: Should You Refinance Your Car Loan? Worked Examples
+- Description: Should you refinance your car loan? With $25,000 and 48 months left, going from an assumed 9% APR to 6% saves $35 a month, or $1,380 after an assumed $300 fee. Stretching to 60 months lowers the payment to $483 but saves only $563. See break-even months and what to check first.
+
 ### 1.6 Pin entries: calculators (8)
 
 Pin image URL pattern: `https://www.capitiro.com/pin/calculators/<slug>`. Destination: `https://www.capitiro.com/calculators/<slug>`.
