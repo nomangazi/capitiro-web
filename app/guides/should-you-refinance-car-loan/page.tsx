@@ -38,7 +38,7 @@ export default function Page() {
 
       <h2>Key takeaways</h2>
       <ul>
-        <li>A lower rate over the same remaining term cuts both the payment and the total cost.</li>
+        <li>A lower rate over the same remaining term cuts both the payment and the interest; the total cost falls only if that saving beats the fees.</li>
         <li>A longer term cuts the payment more, but you pay interest for longer.</li>
         <li>In the example, 60 months lowers the payment to $483 but costs $817 more interest than 48 months at the same 6%.</li>
         <li>Compare what is left to pay on each loan, including every fee, not only the monthly payment.</li>
@@ -46,8 +46,8 @@ export default function Page() {
       <p>
         <small>
           All rates and fees here are assumed for illustration, not current offers or averages. Examples use fixed rates, equal
-          monthly payments and interest charged monthly at APR ÷ 12. Figures are rounded to the nearest dollar. The arithmetic is
-          the same in pounds or euros.
+          monthly payments and interest charged monthly at APR ÷ 12. Figures are rounded to the nearest dollar. The same logic applies
+          in pounds or euros, though UK and EU APRs are calculated differently and include some fees.
         </small>
       </p>
 
@@ -131,8 +131,8 @@ export default function Page() {
       </p>
       <p>
         A lower rate does not guarantee a lower total. For this balance, a 60-month loan costs the same interest as the current
-        48-month one at about 7.2% APR, before fees. A 60-month offer above that would lower your payment and still cost more
-        overall.
+        48-month one at about 7.2% APR, before fees. A 60-month offer somewhat above that could still lower your payment
+        while costing more overall.
       </p>
       <p>
         A longer loan also pays down slowly. After 12 months, the balance would be $20,580 on the 60-month loan, compared with
@@ -141,7 +141,7 @@ export default function Page() {
         <Link href="/guides/car-loan-48-vs-72-months">48 vs 72 month car loan comparison</Link>.
       </p>
       <p>
-        If you need the lower required payment as a safety net, you could take 60 months and keep paying $587. The loan would then
+        If you need the lower required payment as a safety net, you could take 60 months and keep paying the 48-month payment of $587.13. The loan would then
         end in 48 months with $3,182 of interest, the same as the shorter loan. This assumes the rate is identical for both terms,
         extra money goes straight to the balance and there is no charge for paying early. Read more on{" "}
         <Link href="/guides/pay-off-car-loan-early">paying off a car loan early</Link>.
